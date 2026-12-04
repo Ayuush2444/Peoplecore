@@ -1,0 +1,70 @@
+            name             |          applied_at           
+-----------------------------+-------------------------------
+ 001_core.sql                | 2026-12-04 08:40:52.629842+00
+ 002_workforce.sql           | 2026-12-04 08:50:26.402518+00
+ 003_payroll.sql             | 2026-12-04 08:55:48.131865+00
+ 004_people_records.sql      | 2026-12-04 09:00:03.723892+00
+ 005_integrations.sql        | 2026-12-04 09:05:29.149564+00
+ 006_organization.sql        | 2026-12-04 09:05:29.149564+00
+ 007_demo_workforce.sql      | 2026-12-04 09:09:59.427224+00
+ 008_payroll_adjustments.sql | 2026-12-04 09:12:37.744556+00
+ 009_shift_history.sql       | 2026-12-04 09:28:38.259555+00
+(9 rows)
+
+   status   | count 
+------------+-------
+ active     |    29
+ onboarding |     1
+(2 rows)
+
+    table_name     |                   conname                    | contype 
+-------------------+----------------------------------------------+---------
+ leave_requests    | leave_requests_check                         | c
+ leave_requests    | leave_requests_days_check                    | c
+ leave_requests    | leave_requests_employee_id_daterange_excl    | x
+ leave_requests    | leave_requests_employee_id_fkey              | f
+ leave_requests    | leave_requests_pkey                          | p
+ leave_requests    | leave_requests_state_check                   | c
+ leave_requests    | leave_requests_type_id_fkey                  | f
+ payroll_items     | payroll_items_employee_id_fkey               | f
+ payroll_items     | payroll_items_pkey                           | p
+ payroll_items     | payroll_items_run_id_fkey                    | f
+ payroll_runs      | payroll_runs_approved_by_fkey                | f
+ payroll_runs      | payroll_runs_check                           | c
+ payroll_runs      | payroll_runs_check1                          | c
+ payroll_runs      | payroll_runs_check2                          | c
+ payroll_runs      | payroll_runs_check3                          | c
+ payroll_runs      | payroll_runs_daterange_excl                  | x
+ payroll_runs      | payroll_runs_pkey                            | p
+ payroll_runs      | payroll_runs_prepared_by_fkey                | f
+ payroll_runs      | payroll_runs_state_check                     | c
+ shift_assignments | shift_assignments_check                      | c
+ shift_assignments | shift_assignments_employee_id_fkey           | f
+ shift_assignments | shift_assignments_employee_id_tstzrange_excl | x
+ shift_assignments | shift_assignments_employee_id_work_day_key   | u
+ shift_assignments | shift_assignments_pkey                       | p
+ shift_assignments | shift_assignments_shift_id_fkey              | f
+(25 rows)
+
+                  indexname                   |                                                                                                                    indexdef                                                                                                                    
+----------------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ employees_code_key                           | CREATE UNIQUE INDEX employees_code_key ON public.employees USING btree (code)
+ employees_department_idx                     | CREATE INDEX employees_department_idx ON public.employees USING btree (department_id, id)
+ employees_email_key                          | CREATE UNIQUE INDEX employees_email_key ON public.employees USING btree (email)
+ employees_manager_idx                        | CREATE INDEX employees_manager_idx ON public.employees USING btree (manager_id)
+ employees_pkey                               | CREATE UNIQUE INDEX employees_pkey ON public.employees USING btree (id)
+ leave_employee_recent                        | CREATE INDEX leave_employee_recent ON public.leave_requests USING btree (employee_id, id DESC)
+ leave_requests_employee_id_daterange_excl    | CREATE INDEX leave_requests_employee_id_daterange_excl ON public.leave_requests USING gist (employee_id, daterange(start_day, end_day, '[]'::text)) WHERE (state = ANY (ARRAY['manager_pending'::text, 'hr_pending'::text, 'approved'::text]))
+ leave_requests_pkey                          | CREATE UNIQUE INDEX leave_requests_pkey ON public.leave_requests USING btree (id)
+ payroll_employee_items                       | CREATE INDEX payroll_employee_items ON public.payroll_items USING btree (employee_id, run_id DESC)
+ payroll_items_pkey                           | CREATE UNIQUE INDEX payroll_items_pkey ON public.payroll_items USING btree (run_id, employee_id)
+ shift_assignments_employee_id_tstzrange_excl | CREATE INDEX shift_assignments_employee_id_tstzrange_excl ON public.shift_assignments USING gist (employee_id, tstzrange(starts_at, ends_at, '[)'::text))
+ shift_assignments_employee_id_work_day_key   | CREATE UNIQUE INDEX shift_assignments_employee_id_work_day_key ON public.shift_assignments USING btree (employee_id, work_day)
+ shift_assignments_pkey                       | CREATE UNIQUE INDEX shift_assignments_pkey ON public.shift_assignments USING btree (id)
+(13 rows)
+
+ id |  state   | prepared | executed 
+----+----------+----------+----------
+  5 | executed |        5 |        5
+(1 row)
+

@@ -1,0 +1,104 @@
+x-api-env: &api-env
+  POSTGRES_HOST: postgres
+  POSTGRES_PORT: 5432
+  POSTGRES_DB: ${POSTGRES_DB}
+  APP_DB_PASSWORD: ${APP_DB_PASSWORD:?Run setup.ps1 first}
+  POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Run setup.ps1 first}
+  JWT_SECRET: ${JWT_SECRET:?Run setup.ps1 first}
+  DEMO_PASSWORD: ${DEMO_PASSWORD:?Run setup.ps1 first}
+  API_HOST: 0.0.0.0
+  API_PORT: 4317
+  PAYROLL_URL: http://payroll:8317
+  ANALYTICS_URL: http://analytics:8318
+  REDIS_HOST: redis
+  REDIS_PORT: 6379
+
+x-app-restrictions: &app-restrictions
+  init: true
+  security_opt: ["no-new-privileges:true"]
+  cap_drop: [ALL]
+
+services:
+  migrate:
+    <<: *app-restrictions
+    build:
+      context: .
+      dockerfile: infrastructure/docker/backend.Dockerfile
+    image: peoplecore-api:local
+    environment:
+      <<: *api-env
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Run setup.ps1 first}
+    command: ["node","--import","tsx","src/migrate.ts"]
+    depends_on:
+      postgres:
+        condition: service_healthy
+  api:
+    <<: *app-restrictions
+    image: peoplecore-api:local
+    build:
+      context: .
+      dockerfile: infrastructure/docker/backend.Dockerfile
+    environment: *api-env
+    ports: ["127.0.0.1:14317:4317"]
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+      payroll:
+        condition: service_healthy
+      analytics:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD","node","-e","fetch('http://127.0.0.1:4317/ready').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 4s
+      timeout: 3s
+      retries: 30
+  worker:
+    <<: *app-restrictions
+    pull_policy: never
+    image: peoplecore-api:local
+    environment: *api-env
+    command: ["node","--import","tsx","src/worker.ts"]
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+      redis:
+        condition: service_healthy
+  web:
+    <<: *app-restrictions
+    build:
+      context: .
+      dockerfile: infrastructure/docker/frontend.Dockerfile
+    image: peoplecore-web:local
+    ports: ["127.0.0.1:14318:4318"]
+    depends_on:
+      api:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD","node","-e","fetch('http://127.0.0.1:4318/').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 4s
+      timeout: 3s
+      retries: 30
+  payroll:
+    <<: *app-restrictions
+    image: peoplecore-payroll:local
+    build:
+      context: .
+      dockerfile: infrastructure/docker/payroll.Dockerfile
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request; urllib.request.urlopen('http://127.0.0.1:8317/health', timeout=2)"]
+      interval: 4s
+      timeout: 3s
+      retries: 30
+  analytics:
+    <<: *app-restrictions
+    image: peoplecore-analytics:local
+    build:
+      context: .
+      dockerfile: infrastructure/docker/analytics.Dockerfile
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request; urllib.request.urlopen('http://127.0.0.1:8318/health', timeout=2)"]
+      interval: 4s
+      timeout: 3s
+      retries: 30
+

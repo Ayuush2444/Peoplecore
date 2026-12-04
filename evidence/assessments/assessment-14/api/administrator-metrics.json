@@ -1,0 +1,13 @@
+{
+  "path": "/api/v1/metrics",
+  "status": 200,
+  "body": {
+    "data": {
+      "startedAt": "2026-12-04T09:35:00.309Z",
+      "requests": 206,
+      "clientErrors": 5,
+      "serverErrors": 0,
+      "meanResponseMs": 9
+    }
+  }
+}

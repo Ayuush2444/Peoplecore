@@ -1,0 +1,10 @@
+NAME                     IMAGE                                                                     COMMAND                  SERVICE     CREATED          STATUS                      PORTS
+peoplecore-analytics-1   sha256:f2522a5dcb7605984f8c1376e8729bf3664e37968267614f85f28b61872bc03a   "python -m uvicorn s…"   analytics   16 minutes ago   Up 16 minutes (healthy)     8318/tcp
+peoplecore-api-1         peoplecore-api:local                                                      "docker-entrypoint.s…"   api         12 seconds ago   Up 10 seconds (healthy)     127.0.0.1:14317->4317/tcp
+peoplecore-migrate-1     peoplecore-api:local                                                      "docker-entrypoint.s…"   migrate     13 seconds ago   Exited (0) 10 seconds ago   
+peoplecore-payroll-1     sha256:9464f325b36d8cabb94a7e38dd267f38848245b301866de31f93724d9d0c3697   "python -m uvicorn s…"   payroll     12 minutes ago   Up 12 minutes (healthy)     8317/tcp
+peoplecore-postgres-1    postgres:17-bookworm                                                      "docker-entrypoint.s…"   postgres    54 minutes ago   Up 54 minutes (healthy)     127.0.0.1:15437->5432/tcp
+peoplecore-proxy-1       nginxinc/nginx-unprivileged:stable-alpine                                 "/docker-entrypoint.…"   proxy       26 minutes ago   Up Less than a second       127.0.0.1:14443->8443/tcp
+peoplecore-redis-1       redis:7-alpine                                                            "docker-entrypoint.s…"   redis       29 minutes ago   Up 29 minutes (healthy)     127.0.0.1:16397->6379/tcp
+peoplecore-web-1         peoplecore-web:local                                                      "docker-entrypoint.s…"   web         12 seconds ago   Up 6 seconds (healthy)      127.0.0.1:14318->4318/tcp
+peoplecore-worker-1      peoplecore-api:local                                                      "docker-entrypoint.s…"   worker      12 seconds ago   Up 10 seconds               4317/tcp

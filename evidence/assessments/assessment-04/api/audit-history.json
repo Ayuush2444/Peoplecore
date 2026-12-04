@@ -1,0 +1,908 @@
+{
+  "path": "/api/v1/audit",
+  "status": 200,
+  "body": {
+    "data": [
+      {
+        "id": "815",
+        "actor_id": 5,
+        "action": "login",
+        "entity": "session",
+        "entity_id": "d192a43f-88a1-41e0-a254-3a7d280f4227",
+        "request_id": "d7876121-d4de-4435-834b-57a7c68b4727",
+        "occurred_at": "2026-12-04T09:35:49.288Z"
+      },
+      {
+        "id": "814",
+        "actor_id": 4,
+        "action": "login",
+        "entity": "session",
+        "entity_id": "34c9e05c-9457-481e-8c23-4663b84f5047",
+        "request_id": "5eacfd18-1e13-42d5-ba52-132d4bece2e2",
+        "occurred_at": "2026-12-04T09:35:49.253Z"
+      },
+      {
+        "id": "813",
+        "actor_id": 2,
+        "action": "login",
+        "entity": "session",
+        "entity_id": "22804e6b-7204-427a-beb6-71b42d15f67c",
+        "request_id": "e79b451a-a857-4791-95c1-35e3b9a666f8",
+        "occurred_at": "2026-12-04T09:35:49.219Z"
+      },
+      {
+        "id": "812",
+        "actor_id": 3,
+        "action": "login",
+        "entity": "session",
+        "entity_id": "d3c9b339-9faa-45e9-8955-500645aa62b1",
+        "request_id": "54f4d642-f755-4187-a53d-e0246b99920d",
+        "occurred_at": "2026-12-04T09:35:49.15Z"
+      },
+      {
+        "id": "811",
+        "actor_id": 1,
+        "action": "attendance_correction_approved",
+        "entity": "attendance_correction",
+        "entity_id": "9",
+        "request_id": "ebcf1086-6f2b-47e6-adc8-c1d4671fd47e",
+        "occurred_at": "2026-12-04T09:35:48.71Z"
+      },
+      {
+        "id": "810",
+        "actor_id": 1,
+        "action": "login",
+        "entity": "session",
+        "entity_id": "ddbeb7e2-b5cf-4fbd-93e0-6bc6ab8cea0c",
+        "request_id": "a8ed7986-6072-43e2-b060-f596597cdea8",
+        "occurred_at": "2026-12-04T09:35:48.573Z"
+      },
+      {
+        "id": "809",
+        "actor_id": 2,
+        "action": "logout",
+        "entity": "session",
+        "entity_id": "b7fca9df-e161-4ed4-bca3-23649ee83694",
+        "request_id": "c401a653-9eea-4d2b-846c-66edd33c0251",
+        "occurred_at": "2026-12-04T09:35:48.444Z"
+      },
+      {
+        "id": "808",
+        "actor_id": 2,
+        "action": "attendance_correction_requested",
+        "entity": "attendance_correction",
+        "entity_id": "9",
+        "request_id": "0fd84ea2-72c4-41ef-8ddc-ab47a7b352d6",
+        "occurred_at": "2026-12-04T09:35:48.364Z"
+      },
+      {
+        "id": "807",
+        "actor_id": 2,
+        "action": "clock-out",
+        "entity": "attendance",
+        "entity_id": "39",
+        "request_id": "7f96b521-856a-481c-8918-47344eed3618",
+        "occurred_at": "2026-12-04T09:35:48.246Z"
+      },
+      {
+        "id": "806",
+        "actor_id": 2,
+        "action": "clock-in",
+        "entity": "attendance",
+        "entity_id": "39",
+        "request_id": "e755c4dc-c523-4bc5-b785-675fbef92524",
+        "occurred_at": "2026-12-04T09:35:48.163Z"
+      },
+      {
+        "id": "805",
+        "actor_id": 2,
+        "action": "login",
+        "entity": "session",
+        "entity_id": "b7fca9df-e161-4ed4-bca3-23649ee83694",
+        "request_id": "e5f9348c-21ae-4f15-85a7-7785ed1ad4e6",
+        "occurred_at": "2026-12-04T09:35:47.992Z"
+      },
+      {
+        "id": "804",
+        "actor_id": 3,
+        "action": "login",
+        "entity": "session",
+        "entity_id": "228a6317-3f99-4025-a13d-21fe964621a0",
+        "request_id": "85a119f2-7f72-45a9-980b-ccbb4a6f45a3",
+        "occurred_at": "2026-12-04T09:35:47.495Z"
+      },
+      {
+        "id": "803",
+        "actor_id": 2,
+        "action": "leave_cancelled",
+        "entity": "leave",
+        "entity_id": "27",
+        "request_id": "ebf4b5b9-17ed-4b10-a19e-2ede4c8ecdab",
+        "occurred_at": "2026-12-04T09:35:47.167Z"
+      },
+      {
+        "id": "802",
+        "actor_id": 2,
+        "action": "login",
+        "entity": "session",
+        "entity_id": "aa452251-c953-4c80-955d-217a5e671461",
+        "request_id": "f4a3facb-f335-4427-b392-b16c775d54ea",
+        "occurred_at": "2026-12-04T09:35:47.027Z"
+      },
+      {
+        "id": "801",
+        "actor_id": 3,
+        "action": "logout",
+        "entity": "session",
+        "entity_id": "d67c97f1-c0b8-4f2a-bc91-fb3f088f812d",
+        "request_id": "8cc42da1-6cbc-453a-a967-fac612c103c3",
+        "occurred_at": "2026-12-04T09:35:46.933Z"
+      },
+      {
+        "id": "800",
+        "actor_id": 3,
+        "action": "leave_approved",
+        "entity": "leave",
+        "entity_id": "27",
+        "request_id": "39d30737-895c-4ae3-8cbb-4a1708aa8b4a",
+        "occurred_at": "2026-12-04T09:35:46.836Z"
+      },
+      {
+        "id": "799",
+        "actor_id": 3,
+        "action": "login",
+        "entity": "session",
+        "entity_id": "d67c97f1-c0b8-4f2a-bc91-fb3f088f812d",
+        "request_id": "32597923-c174-495d-96e7-c251d8ec957e",
+        "occurred_at": "2026-12-04T09:35:46.697Z"
+      },
+      {
+        "id": "798",
+        "actor_id": 1,
+        "action": "logout",
+        "entity": "session",
+        "entity_id": "73d07013-7bfa-473d-a050-09d26ffbe7ff",
+        "request_id": "eec1c97f-19c5-43c1-99c3-5bb4b21aab73",
+        "occurred_at": "2026-12-04T09:35:46.585Z"
+      },
+      {
+        "id": "797",
+        "actor_id": 1,
+        "action": "leave_hr_pending",
+        "entity": "leave",
+        "entity_id": "27",
+        "request_id": "1a45003b-b10a-4b62-a1e6-a49f2b489178",
+        "occurred_at": "2026-12-04T09:35:46.52Z"
+      },
+      {
+        "id": "796",
+        "actor_id": 1,
+        "action": "login",
+        "entity": "session",
+        "entity_id": "73d07013-7bfa-473d-a050-09d26ffbe7ff",
+        "request_id": "57671a67-6cb4-494f-a45e-69c554efa0b0",
+        "occurred_at": "2026-12-04T09:35:46.383Z"
+      },
+      {
+        "id": "795",
+        "actor_id": 2,
+        "action": "logout",
+        "entity": "session",
+        "entity_id": "cc3ca562-655f-41de-abdd-84f503c4b048",
+        "request_id": "a5a24f6e-8944-4fca-9a51-7f86239b1a4a",
+        "occurred_at": "2026-12-04T09:35:46.274Z"
+      },
+      {
+        "id": "794",
+        "actor_id": 2,
+        "action": "leave_requested",
+        "entity": "leave",
+        "entity_id": "27",
+        "request_id": "f936c916-893e-4bdc-a337-a6f843658824",
+        "occurred_at": "2026-12-04T09:35:46.207Z"
+      },
+      {
+        "id": "793",
+        "actor_id": 2,
+        "action": "login",
+        "entity": "session",
+        "entity_id": "cc3ca562-655f-41de-abdd-84f503c4b048",
+        "request_id": "6ae418c7-2aae-405a-8b8f-342c18cced08",
+        "occurred_at": "2026-12-04T09:35:46.035Z"
+      },
+      {
+        "id": "792",
+        "actor_id": 2,
+        "action": "payslip_downloaded",
+        "entity": "payroll_run",
+        "entity_id": "5",
+        "request_id": "c1b2c81b-6de1-4893-b9eb-0db8dffc9e33",
+        "occurred_at": "2026-12-04T09:35:45.546Z"
+      },
+      {
+        "id": "791",
+        "actor_id": 2,
+        "action": "login",
+        "entity": "session",
+        "entity_id": "aa6ae79c-28b8-4a3d-b08f-967922b03f88",
+        "request_id": "e9ea9be7-603b-4df4-a2e4-626e8b09d3bb",
+        "occurred_at": "2026-12-04T09:35:45.405Z"
+      },
+      {
+        "id": "790",
+        "actor_id": 4,
+        "action": "logout",
+        "entity": "session",
+        "entity_id": "6e70518a-e042-4f7a-b4e8-d3cc65a07b2f",
+        "request_id": "0d49bda9-d618-4d02-9b40-50de00fbec1e",
+        "occurred_at": "2026-12-04T09:35:45.292Z"
+      },
+      {
+        "id": "789",
+        "actor_id": 4,
+        "action": "login",
+        "entity": "session",
+        "entity_id": "6e70518a-e042-4f7a-b4e8-d3cc65a07b2f",
+        "request_id": "de92b39f-ee3c-49e0-80b7-8d07271a3f49",
+        "occurred_at": "2026-12-04T09:35:44.909Z"
+      },
+      {
+        "id": "788",
+        "actor_id": 2,
+        "action": "logout",
+        "entity": "session",
+        "entity_id": "6a41f4f3-59e4-4526-a5c9-bdcec6c3d160",
+        "request_id": "3fa4fe8a-bfa2-424e-8149-e85b2fb07234",
+        "occurred_at": "2026-12-04T09:35:44.115Z"
+      },
+      {
+        "id": "787",
+        "actor_id": 2,
+        "action": "login",
+        "entity": "session",
+        "entity_id": "6a41f4f3-59e4-4526-a5c9-bdcec6c3d160",
+        "request_id": "212de523-d027-4967-ac91-b437ac973b67",
+        "occurred_at": "2026-12-04T09:35:43.959Z"
+      },
+      {
+        "id": "786",
+        "actor_id": 5,
+        "action": "logout",
+        "entity": "session",
+        "entity_id": "b37026be-5f19-43a7-8beb-f4a1c166d2f2",
+        "request_id": "41120f46-4590-44c4-9fd7-9a93594912c6",
+        "occurred_at": "2026-12-04T09:35:43.832Z"
+      },
+      {
+        "id": "785",
+        "actor_id": 5,
+        "action": "login",
+        "entity": "session",
+        "entity_id": "b37026be-5f19-43a7-8beb-f4a1c166d2f2",
+        "request_id": "25ee2c82-7276-4041-8019-dba5f09d636a",
+        "occurred_at": "2026-12-04T09:35:43.679Z"
+      },
+      {
+        "id": "784",
+        "actor_id": 4,
+        "action": "logout",
+        "entity": "session",
+        "entity_id": "d7814368-b3cf-450d-8f88-4eb6a174da50",
+        "request_id": "0bf55e88-1278-48eb-9fe0-3f711023ccc0",
+        "occurred_at": "2026-12-04T09:35:43.535Z"
+      },
+      {
+        "id": "783",
+        "actor_id": 4,
+        "action": "login",
+        "entity": "session",
+        "entity_id": "d7814368-b3cf-450d-8f88-4eb6a174da50",
+        "request_id": "64321abe-72c8-4d95-8232-a24385de0a2d",
+        "occurred_at": "2026-12-04T09:35:43.412Z"
+      },
+      {
+        "id": "782",
+        "actor_id": 1,
+        "action": "logout",
+        "entity": "session",
+        "entity_id": "9b1848a3-d33b-4580-b7f1-6fdf5ad2a4ee",
+        "request_id": "6cd7f4c9-cc58-4083-9d93-58d04dff6d22",
+        "occurred_at": "2026-12-04T09:35:43.27Z"
+      },
+      {
+        "id": "781",
+        "actor_id": 1,
+        "action": "login",
+        "entity": "session",
+        "entity_id": "9b1848a3-d33b-4580-b7f1-6fdf5ad2a4ee",
+        "request_id": "143d292b-2846-4218-9448-4194694fa5a2",
+        "occurred_at": "2026-12-04T09:35:43.119Z"
+      },
+      {
+        "id": "780",
+        "actor_id": 2,
+        "action": "clock-out",
+        "entity": "attendance",
+        "entity_id": "38",
+        "request_id": "765149cb-578d-4346-92c0-d10e81447e26",
+        "occurred_at": "2026-12-04T09:35:42.654Z"
+      },
+      {
+        "id": "779",
+        "actor_id": 2,
+        "action": "clock-in",
+        "entity": "attendance",
+        "entity_id": "38",
+        "request_id": "9de68356-c924-4add-96f1-cb4f63b8ae0b",
+        "occurred_at": "2026-12-04T09:35:42.522Z"
+      },
+      {
+        "id": "778",
+        "actor_id": 2,
+        "action": "login",
+        "entity": "session",
+        "entity_id": "72b6fc24-8bab-47e6-a95e-763c382c0008",
+        "request_id": "2e73b0f7-ca7d-4453-bff6-c44e76cc6676",
+        "occurred_at": "2026-12-04T09:35:42.388Z"
+      },
+      {
+        "id": "777",
+        "actor_id": 3,
+        "action": "login",
+        "entity": "session",
+        "entity_id": "6585767b-e2f7-416a-8a02-1754ad305d71",
+        "request_id": "6f98c685-1880-4fdd-bd62-fed5cf4de644",
+        "occurred_at": "2026-12-04T09:35:41.695Z"
+      },
+      {
+        "id": "776",
+        "actor_id": 2,
+        "action": "login_failed",
+        "entity": "account",
+        "entity_id": null,
+        "request_id": "6dcfb00a-a2d7-406a-a952-11fda46451d2",
+        "occurred_at": "2026-12-04T09:35:41.157Z"
+      },
+      {
+        "id": "775",
+        "actor_id": 5,
+        "action": "login",
+        "entity": "session",
+        "entity_id": "87303367-cd52-4902-b34e-7d6ca3373b55",
+        "request_id": "bb8aa0b2-a59e-4f95-b521-571e31a26ccf",
+        "occurred_at": "2026-12-04T09:35:40.88Z"
+      },
+      {
+        "id": "774",
+        "actor_id": 3,
+        "action": "login",
+        "entity": "session",
+        "entity_id": "e1f330ec-1d0d-478e-a4be-5a6436385f79",
+        "request_id": "17e51431-2c79-4fc1-b356-0bd2e96578c3",
+        "occurred_at": "2026-12-04T09:35:40.351Z"
+      },
+      {
+        "id": "773",
+        "actor_id": 2,
+        "action": "login",
+        "entity": "session",
+        "entity_id": "e7da95ff-a579-4afa-a4ec-2ff7e76c8a56",
+        "request_id": "2f079c6a-4c6a-441f-9278-49c99e934e6b",
+        "occurred_at": "2026-12-04T09:35:40.1Z"
+      },
+      {
+        "id": "772",
+        "actor_id": 3,
+        "action": "login",
+        "entity": "session",
+        "entity_id": "6bc7ef88-c1e3-4ded-b572-9d5eecfcc740",
+        "request_id": "bffb1f5f-ffc7-4242-af41-c1449478e7cc",
+        "occurred_at": "2026-12-04T09:35:40.046Z"
+      },
+      {
+        "id": "771",
+        "actor_id": 3,
+        "action": "login",
+        "entity": "session",
+        "entity_id": "7f1b8ae4-d890-4931-b968-d9b6e5e04beb",
+        "request_id": "1bd2622c-4071-4dd1-bb12-0294ca6f4547",
+        "occurred_at": "2026-12-04T09:35:38.665Z"
+      },
+      {
+        "id": "770",
+        "actor_id": 4,
+        "action": "payroll_prepared",
+        "entity": "payroll_run",
+        "entity_id": "29",
+        "request_id": "ab1cd275-6b7e-497e-989b-9f18bfb30665",
+        "occurred_at": "2026-12-04T09:35:18.677Z"
+      },
+      {
+        "id": "769",
+        "actor_id": 5,
+        "action": "payroll_correction_approved",
+        "entity": "payroll_adjustment",
+        "entity_id": "8",
+        "request_id": "e65faee5-573e-4952-baae-49f8e0f56730",
+        "occurred_at": "2026-12-04T09:35:18.667Z"
+      },
+      {
+        "id": "768",
+        "actor_id": 4,
+        "action": "payroll_correction_entered",
+        "entity": "payroll_adjustment",
+        "entity_id": "8",
+        "request_id": "aef024f6-2e64-4bf4-953e-35fcfa943e18",
+        "occurred_at": "2026-12-04T09:35:18.649Z"
+      },
+      {
+        "id": "767",
+        "actor_id": 4,
+        "action": "payroll_executed",
+        "entity": "payroll_run",
+        "entity_id": "27",
+        "request_id": "42de1bb1-dece-4a11-aee2-a6cc9bc803ad",
+        "occurred_at": "2026-12-04T09:35:18.611Z"
+      },
+      {
+        "id": "766",
+        "actor_id": 2,
+        "action": "logout",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "d81580c6-f966-436f-8d18-e91b81914a32",
+        "occurred_at": "2026-12-04T09:35:18.476Z"
+      },
+      {
+        "id": "765",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "b0b16b30-c24e-4689-b64f-bc3ca3afe47b",
+        "occurred_at": "2026-12-04T09:35:18.468Z"
+      },
+      {
+        "id": "764",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "1010381d-3549-4f29-bd19-7f46a75f62ae",
+        "occurred_at": "2026-12-04T09:35:18.46Z"
+      },
+      {
+        "id": "763",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "c26f1ec0-9fec-4441-b1e9-cb47ae48afae",
+        "occurred_at": "2026-12-04T09:35:18.452Z"
+      },
+      {
+        "id": "762",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "d00bc442-4fb1-4193-ab3a-7c07b5dc56b9",
+        "occurred_at": "2026-12-04T09:35:18.444Z"
+      },
+      {
+        "id": "761",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "38ee9982-e2f5-4fe1-8f78-871f649e30ad",
+        "occurred_at": "2026-12-04T09:35:18.436Z"
+      },
+      {
+        "id": "760",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "911679e4-e52e-48fa-a846-7f085573f05a",
+        "occurred_at": "2026-12-04T09:35:18.428Z"
+      },
+      {
+        "id": "759",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "2ffd8259-613e-4807-b065-b7130fce47a8",
+        "occurred_at": "2026-12-04T09:35:18.419Z"
+      },
+      {
+        "id": "758",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "cc67ed71-60e6-4fcc-afff-3f6927b0bb00",
+        "occurred_at": "2026-12-04T09:35:18.411Z"
+      },
+      {
+        "id": "757",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "c9522b06-c689-428e-ae1f-c9f65d05ef95",
+        "occurred_at": "2026-12-04T09:35:18.402Z"
+      },
+      {
+        "id": "756",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "808cbd25-de0d-4784-8f56-e3fcf428762f",
+        "occurred_at": "2026-12-04T09:35:18.394Z"
+      },
+      {
+        "id": "755",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "af75437a-58e4-4713-9a47-f01fc4027af2",
+        "occurred_at": "2026-12-04T09:35:18.386Z"
+      },
+      {
+        "id": "754",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "8916cfbf-4bb8-49d9-afb3-bd718c2c8582",
+        "occurred_at": "2026-12-04T09:35:18.376Z"
+      },
+      {
+        "id": "753",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "d3a88a64-9504-4b99-b43b-81b2860091fa",
+        "occurred_at": "2026-12-04T09:35:18.365Z"
+      },
+      {
+        "id": "752",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "3d14dee1-e2f1-49a6-9b9f-3710cd9e5ab4",
+        "occurred_at": "2026-12-04T09:35:18.354Z"
+      },
+      {
+        "id": "751",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "a2c5c7e8-3eb1-4d57-9377-4039046975d4",
+        "occurred_at": "2026-12-04T09:35:18.345Z"
+      },
+      {
+        "id": "750",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "1eddbd4d-5a74-4dda-9d38-971245dc568a",
+        "occurred_at": "2026-12-04T09:35:18.335Z"
+      },
+      {
+        "id": "749",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "119f81a6-13ce-475e-91f2-2e3797322bbc",
+        "occurred_at": "2026-12-04T09:35:18.327Z"
+      },
+      {
+        "id": "748",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "462f5b2e-eb6a-4de2-8647-7430688d580f",
+        "occurred_at": "2026-12-04T09:35:18.318Z"
+      },
+      {
+        "id": "747",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "91f2b0b2-a157-4520-974d-b662ab80d711",
+        "occurred_at": "2026-12-04T09:35:18.309Z"
+      },
+      {
+        "id": "746",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "cfb3bd66-8d78-49d7-9d9b-1430c2719520",
+        "occurred_at": "2026-12-04T09:35:18.298Z"
+      },
+      {
+        "id": "745",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "a71c33f5-0736-447d-878f-4497365dca9d",
+        "occurred_at": "2026-12-04T09:35:18.288Z"
+      },
+      {
+        "id": "744",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "61a328b3-410f-4bea-b86d-e9161c650dc1",
+        "occurred_at": "2026-12-04T09:35:18.278Z"
+      },
+      {
+        "id": "743",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "642c000e-7217-4b24-90e5-b4a6d0cb69ae",
+        "occurred_at": "2026-12-04T09:35:18.269Z"
+      },
+      {
+        "id": "742",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "ea32ed5e-28c9-4a93-92f6-f2dfc8a7e458",
+        "occurred_at": "2026-12-04T09:35:18.243Z"
+      },
+      {
+        "id": "741",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "2a9e167a-a188-4925-8390-12b58557e307",
+        "occurred_at": "2026-12-04T09:35:18.232Z"
+      },
+      {
+        "id": "740",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "56f6e3d0-d433-436e-bf2d-a97b2ca1912d",
+        "occurred_at": "2026-12-04T09:35:18.22Z"
+      },
+      {
+        "id": "739",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "5327a288-5189-43ed-a7a7-0523b73c6aad",
+        "occurred_at": "2026-12-04T09:35:18.208Z"
+      },
+      {
+        "id": "738",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "57b105b5-ef24-4ad2-950b-6ddbd7b6b270",
+        "occurred_at": "2026-12-04T09:35:18.194Z"
+      },
+      {
+        "id": "737",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "4f8125cf-de84-4bcb-b480-aa92ced74ed1",
+        "occurred_at": "2026-12-04T09:35:18.184Z"
+      },
+      {
+        "id": "736",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "eb70940f-e704-45a8-b9be-3af7c867b4f2",
+        "occurred_at": "2026-12-04T09:35:18.173Z"
+      },
+      {
+        "id": "735",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "bcc64c0b-2ddc-4c68-b5a0-bf4eb86fd3f7",
+        "occurred_at": "2026-12-04T09:35:18.162Z"
+      },
+      {
+        "id": "734",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "cba43bd6-796d-4184-a833-f5df42fd6554",
+        "occurred_at": "2026-12-04T09:35:18.15Z"
+      },
+      {
+        "id": "733",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "b44a5815-08b5-47cf-8014-17ca4bfff828",
+        "occurred_at": "2026-12-04T09:35:18.132Z"
+      },
+      {
+        "id": "732",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "feb8dd75-4725-4c89-abbc-34fdfb9baaa3",
+        "occurred_at": "2026-12-04T09:35:18.12Z"
+      },
+      {
+        "id": "731",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "2b283e59-5421-4721-8f6e-65c49a3fb3c3",
+        "occurred_at": "2026-12-04T09:35:18.11Z"
+      },
+      {
+        "id": "730",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "c8ca245d-0f85-4094-8746-272264938ab5",
+        "occurred_at": "2026-12-04T09:35:18.1Z"
+      },
+      {
+        "id": "729",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "686ab18f-1b53-4246-a76b-650b7e3dbced",
+        "occurred_at": "2026-12-04T09:35:18.089Z"
+      },
+      {
+        "id": "728",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "520e9db5-3537-4e09-8ca9-d8d44f83c7da",
+        "occurred_at": "2026-12-04T09:35:18.079Z"
+      },
+      {
+        "id": "727",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "9cc2403b-dc34-4f75-90c2-eebbd296480a",
+        "occurred_at": "2026-12-04T09:35:18.069Z"
+      },
+      {
+        "id": "726",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "85b783d8-0ad1-454c-8cee-5c30c8a6d1ad",
+        "occurred_at": "2026-12-04T09:35:18.06Z"
+      },
+      {
+        "id": "725",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "2f2f153e-5211-4f06-bdb3-5d05cacb9046",
+        "occurred_at": "2026-12-04T09:35:18.052Z"
+      },
+      {
+        "id": "724",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "c367c308-a9d6-46a6-8441-91b3f9a09d8b",
+        "occurred_at": "2026-12-04T09:35:18.043Z"
+      },
+      {
+        "id": "723",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "6be53e37-bf81-433d-841a-c817928bc006",
+        "occurred_at": "2026-12-04T09:35:18.035Z"
+      },
+      {
+        "id": "722",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "081340db-4935-4adb-94f6-49262b61f915",
+        "occurred_at": "2026-12-04T09:35:18.027Z"
+      },
+      {
+        "id": "721",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "bcf17577-593d-4fca-9dfe-b984ef3323ed",
+        "occurred_at": "2026-12-04T09:35:18.019Z"
+      },
+      {
+        "id": "720",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "45d1f6b8-76c1-4663-a1d9-98608c18a89c",
+        "occurred_at": "2026-12-04T09:35:18.009Z"
+      },
+      {
+        "id": "719",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "f0959b46-e758-447c-80a4-18229adf8788",
+        "occurred_at": "2026-12-04T09:35:18.001Z"
+      },
+      {
+        "id": "718",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "d49fe6a2-a94a-4897-b2e8-923a375480ea",
+        "occurred_at": "2026-12-04T09:35:17.993Z"
+      },
+      {
+        "id": "717",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "d91c42f0-d2e4-4b19-904e-2ab540ec1212",
+        "occurred_at": "2026-12-04T09:35:17.984Z"
+      },
+      {
+        "id": "716",
+        "actor_id": 2,
+        "action": "refresh",
+        "entity": "session",
+        "entity_id": "d2c29352-bb26-40e2-a0de-edbed006e3cb",
+        "request_id": "17ed30b0-3f00-4b18-a684-9e5aba854a02",
+        "occurred_at": "2026-12-04T09:35:17.976Z"
+      }
+    ]
+  }
+}

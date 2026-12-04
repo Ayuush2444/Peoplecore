@@ -1,0 +1,10 @@
+{
+  "path": "/api/v1/employees",
+  "status": 401,
+  "body": {
+    "error": {
+      "message": "Sign in required"
+    },
+    "requestId": "e76fff6d-4f7d-46e7-ad64-09b0ac45af0f"
+  }
+}

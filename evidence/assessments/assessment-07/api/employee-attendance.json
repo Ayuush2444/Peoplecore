@@ -1,0 +1,148 @@
+{
+  "path": "/api/v1/workforce/attendance",
+  "status": 200,
+  "body": {
+    "data": [
+      {
+        "id": 39,
+        "name": "Riley Morgan",
+        "employee_id": 2,
+        "clock_in": "2026-12-04T09:35:48.163Z",
+        "clock_out": "2026-12-04T09:35:48.246Z",
+        "late_minutes": null,
+        "early_minutes": null,
+        "overtime_minutes": null
+      },
+      {
+        "id": 36,
+        "name": "Riley Morgan",
+        "employee_id": 2,
+        "clock_in": "2026-12-04T09:33:44.495Z",
+        "clock_out": "2026-12-04T09:33:44.628Z",
+        "late_minutes": null,
+        "early_minutes": null,
+        "overtime_minutes": null
+      },
+      {
+        "id": 35,
+        "name": "Riley Morgan",
+        "employee_id": 2,
+        "clock_in": "2026-12-04T09:33:23.002Z",
+        "clock_out": "2026-12-04T09:33:23.069Z",
+        "late_minutes": null,
+        "early_minutes": null,
+        "overtime_minutes": null
+      },
+      {
+        "id": 32,
+        "name": "Riley Morgan",
+        "employee_id": 2,
+        "clock_in": "2026-12-04T09:29:28.595Z",
+        "clock_out": "2026-12-04T09:29:28.661Z",
+        "late_minutes": null,
+        "early_minutes": null,
+        "overtime_minutes": null
+      },
+      {
+        "id": 29,
+        "name": "Riley Morgan",
+        "employee_id": 2,
+        "clock_in": "2026-12-04T09:25:55.491Z",
+        "clock_out": "2026-12-04T09:25:55.556Z",
+        "late_minutes": null,
+        "early_minutes": null,
+        "overtime_minutes": null
+      },
+      {
+        "id": 26,
+        "name": "Riley Morgan",
+        "employee_id": 2,
+        "clock_in": "2026-12-04T09:23:11.126Z",
+        "clock_out": "2026-12-04T09:23:11.228Z",
+        "late_minutes": null,
+        "early_minutes": null,
+        "overtime_minutes": null
+      },
+      {
+        "id": 24,
+        "name": "Riley Morgan",
+        "employee_id": 2,
+        "clock_in": "2026-12-04T09:19:53.457Z",
+        "clock_out": "2026-12-04T09:19:53.559Z",
+        "late_minutes": null,
+        "early_minutes": null,
+        "overtime_minutes": null
+      },
+      {
+        "id": 3,
+        "name": "Riley Morgan",
+        "employee_id": 2,
+        "clock_in": "2026-12-04T09:01:10.751Z",
+        "clock_out": "2026-12-04T09:01:10.867Z",
+        "late_minutes": null,
+        "early_minutes": null,
+        "overtime_minutes": null
+      },
+      {
+        "id": 2,
+        "name": "Riley Morgan",
+        "employee_id": 2,
+        "clock_in": "2026-12-04T08:55:56.716Z",
+        "clock_out": "2026-12-04T08:55:56.834Z",
+        "late_minutes": null,
+        "early_minutes": null,
+        "overtime_minutes": null
+      },
+      {
+        "id": 1,
+        "name": "Riley Morgan",
+        "employee_id": 2,
+        "clock_in": "2026-12-04T08:53:58.998Z",
+        "clock_out": "2026-12-04T08:53:59.114Z",
+        "late_minutes": null,
+        "early_minutes": null,
+        "overtime_minutes": null
+      },
+      {
+        "id": 28,
+        "name": "Riley Morgan",
+        "employee_id": 2,
+        "clock_in": "2025-05-06T03:30:00Z",
+        "clock_out": "2025-05-06T12:00:00Z",
+        "late_minutes": null,
+        "early_minutes": null,
+        "overtime_minutes": null
+      },
+      {
+        "id": 34,
+        "name": "Riley Morgan",
+        "employee_id": 2,
+        "clock_in": "2025-05-06T03:30:00Z",
+        "clock_out": "2025-05-06T12:00:00Z",
+        "late_minutes": null,
+        "early_minutes": null,
+        "overtime_minutes": null
+      },
+      {
+        "id": 31,
+        "name": "Riley Morgan",
+        "employee_id": 2,
+        "clock_in": "2025-05-06T03:30:00Z",
+        "clock_out": "2025-05-06T12:00:00Z",
+        "late_minutes": null,
+        "early_minutes": null,
+        "overtime_minutes": null
+      },
+      {
+        "id": 38,
+        "name": "Riley Morgan",
+        "employee_id": 2,
+        "clock_in": "2025-05-06T03:30:00Z",
+        "clock_out": "2025-05-06T12:00:00Z",
+        "late_minutes": null,
+        "early_minutes": null,
+        "overtime_minutes": null
+      }
+    ]
+  }
+}

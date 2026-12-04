@@ -1,0 +1,10 @@
+{
+  "path": "/api/v1/payroll/runs",
+  "status": 403,
+  "body": {
+    "error": {
+      "message": "Access denied"
+    },
+    "requestId": "0d7efa92-8d5b-4736-a705-ba00733a794d"
+  }
+}

@@ -1,0 +1,11 @@
+.env
+.venv
+.cache
+.tools
+.data
+**/node_modules
+**/.next
+**/__pycache__
+evidence
+database/backups
+

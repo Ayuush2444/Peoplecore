@@ -1,0 +1,46 @@
+{
+  "path": "/api/v1/payroll/payslips",
+  "status": 200,
+  "body": {
+    "data": [
+      {
+        "run_id": 5,
+        "employee_id": 2,
+        "employee_name": "Riley Morgan",
+        "employee_code": "DEMO-EMPLOYEE",
+        "start_day": "2025-03-01",
+        "end_day": "2025-03-31",
+        "result": {
+          "net": "4410.00",
+          "gross": "4900.00",
+          "ruleset": "demo-v1",
+          "earnings": [
+            {
+              "label": "Basic",
+              "amount": "4200.00"
+            },
+            {
+              "label": "Housing",
+              "amount": "700.00"
+            },
+            {
+              "label": "Overtime",
+              "amount": "0.00"
+            }
+          ],
+          "deductions": [
+            {
+              "label": "Unpaid leave",
+              "amount": "0.00"
+            },
+            {
+              "label": "Demo tax",
+              "amount": "490.00"
+            }
+          ],
+          "total_deductions": "490.00"
+        }
+      }
+    ]
+  }
+}

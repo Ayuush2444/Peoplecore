@@ -1,0 +1,658 @@
+ Image peoplecore-web:local Building 
+ Image peoplecore-analytics:local Building 
+ Image peoplecore-api:local Building 
+ Image peoplecore-api:local Building 
+ Image peoplecore-payroll:local Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 2.36kB done
+#1 DONE 0.0s
+
+#2 [web internal] load build definition from frontend.Dockerfile
+#2 transferring dockerfile: 466B done
+#2 DONE 0.0s
+
+#3 [migrate internal] load build definition from backend.Dockerfile
+#3 transferring dockerfile: 405B 0.0s done
+#3 DONE 0.0s
+
+#4 [payroll internal] load build definition from payroll.Dockerfile
+#4 transferring dockerfile: 419B done
+#4 DONE 0.0s
+
+#5 [analytics internal] load build definition from analytics.Dockerfile
+#5 transferring dockerfile: 427B 0.0s done
+#5 DONE 0.0s
+
+#6 [auth] library/node:pull token for registry-1.docker.io
+#6 DONE 0.0s
+
+#7 [auth] library/python:pull token for registry-1.docker.io
+#7 DONE 0.0s
+
+#8 [api internal] load metadata for docker.io/library/node:24-bookworm-slim
+#8 DONE 1.3s
+
+#9 [analytics internal] load metadata for docker.io/library/python:3.11-slim
+#9 DONE 1.3s
+
+#10 [web internal] load .dockerignore
+#10 transferring context: 139B done
+#10 DONE 0.0s
+
+#11 [payroll internal] load build context
+#11 transferring context: 6.89kB 0.0s done
+#11 DONE 0.0s
+
+#12 [payroll 1/5] FROM docker.io/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34
+#12 resolve docker.io/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34 0.0s done
+#12 DONE 0.0s
+
+#13 [analytics internal] load build context
+#13 transferring context: 3.71kB 0.0s done
+#13 DONE 0.0s
+
+#14 [payroll 3/5] COPY services/payroll/runtime-requirements.txt /app/requirements.txt
+#14 CACHED
+
+#15 [payroll 4/5] RUN pip install --no-cache-dir -r requirements.txt
+#15 CACHED
+
+#16 [api 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:f3690d9da7fcdea20facb2f14f08cbd0f6e442164d8b4bae44f11e850597b48f
+#16 resolve docker.io/library/node:24-bookworm-slim@sha256:f3690d9da7fcdea20facb2f14f08cbd0f6e442164d8b4bae44f11e850597b48f 0.0s done
+#16 DONE 0.0s
+
+#17 [payroll 5/5] COPY services/payroll /app/services/payroll
+#17 CACHED
+
+#18 [analytics 4/5] RUN pip install --no-cache-dir -r requirements.txt
+#18 CACHED
+
+#19 [analytics 3/5] COPY services/payroll/runtime-requirements.txt /app/requirements.txt
+#19 CACHED
+
+#20 [analytics 2/5] WORKDIR /app
+#20 CACHED
+
+#21 [analytics 5/5] COPY services/analytics /app/services/analytics
+#21 CACHED
+
+#22 [api internal] load build context
+#22 transferring context: 335.53kB 0.1s done
+#22 DONE 0.1s
+
+#23 [analytics] exporting to image
+#23 exporting layers done
+#23 exporting manifest sha256:4bebdb24418ed6545351cfbcabcb15370c31efbc441db7dc5cdf7fa7ae233379 done
+#23 exporting config sha256:e38f5b4fc7fe01d30da837e6f7cec9408683f66e9f87cd1acfe1343ed56ed0f9 done
+#23 exporting attestation manifest sha256:d72aaf78b53238e086f4161ff23ffad2c3136a150a0ec65e4beac3490d5f7453
+#23 exporting attestation manifest sha256:d72aaf78b53238e086f4161ff23ffad2c3136a150a0ec65e4beac3490d5f7453 0.0s done
+#23 exporting manifest list sha256:afdee4f3f0a3a0f171b99e2871f8f72af52538fdf0b0c3768592ed48686a5f30 0.0s done
+#23 naming to docker.io/library/peoplecore-analytics:local done
+#23 unpacking to docker.io/library/peoplecore-analytics:local 0.0s done
+#23 DONE 0.1s
+
+#22 [migrate internal] load build context
+#22 DONE 0.1s
+
+#24 [web internal] load build context
+#24 transferring context: 243.74kB 0.0s done
+#24 DONE 0.0s
+
+#25 [web 2/7] WORKDIR /app
+#25 CACHED
+
+#26 [web 3/7] COPY --chown=node:node frontend/package*.json ./
+#26 CACHED
+
+#27 [web 4/7] RUN npm ci
+#27 CACHED
+
+#28 [api 2/7] WORKDIR /app/backend
+#28 CACHED
+
+#29 [api 3/7] COPY --chown=node:node backend/package*.json ./
+#29 CACHED
+
+#30 [api 4/7] RUN npm ci
+#30 CACHED
+
+#31 [web 5/7] COPY --chown=node:node frontend/ ./
+#31 DONE 0.1s
+
+#32 [api 5/7] COPY --chown=node:node backend/src ./src
+#32 DONE 0.1s
+
+#33 [payroll] exporting to image
+#33 exporting layers done
+#33 exporting manifest sha256:bf115ad510c3028268c5aafc59b58c60e5709fd707f7554e3cc5051ade6935f9 done
+#33 exporting config sha256:5523d400b6ef1a72f2992190ccfc30e524fb34a196a414568f4b85f86c95cc55 done
+#33 exporting attestation manifest sha256:854e77631c483dbe187f0c40ec1020997a4ac56a904cca53107a4816416a5e4f 0.0s done
+#33 exporting manifest list sha256:de0a876598b01e4a7d6e73178619faab608f71222dff972e3959e087218c0eb5 0.0s done
+#33 naming to docker.io/library/peoplecore-payroll:local 0.0s done
+#33 unpacking to docker.io/library/peoplecore-payroll:local 0.0s done
+#33 DONE 0.1s
+
+#34 [api 6/7] COPY --chown=node:node database/migrations /app/database/migrations
+#34 DONE 0.1s
+
+#35 [web 6/7] RUN npm run build
+#35 ...
+
+#34 [api 6/7] COPY --chown=node:node database/migrations /app/database/migrations
+#34 DONE 0.1s
+
+#36 [payroll] resolving provenance for metadata file
+#36 DONE 0.0s
+
+#37 [migrate 7/7] COPY --chown=node:node docs/api/openapi.json /app/docs/api/openapi.json
+#37 DONE 0.1s
+
+#38 [analytics] resolving provenance for metadata file
+#38 DONE 0.0s
+
+#35 [web 6/7] RUN npm run build
+#35 0.323 
+#35 0.323 > build
+#35 0.323 > next build
+#35 0.323 
+#35 ...
+
+#39 [api] exporting to image
+#39 exporting layers 0.1s done
+#39 exporting manifest sha256:aa5420535dabad168c86903e202a4cb8020016a247aac78f292bb4fcc8d4a259 0.0s done
+#39 exporting config sha256:50e1fdfd12be5c395e37046e71ff7169befed73f116a088f2a2aebb73a814e5f 0.0s done
+#39 exporting attestation manifest sha256:e7ce462be5e485314cb96e07e050576b0799a9e1fe741330549b702d5ed495cd 0.0s done
+#39 exporting manifest list sha256:ee37bc6942240ef8ce8e15e32820f5783220543e139be5bd939762b1086bc39b 0.0s done
+#39 naming to docker.io/library/peoplecore-api:local done
+#39 unpacking to docker.io/library/peoplecore-api:local 0.1s done
+#39 DONE 0.3s
+
+#35 [web 6/7] RUN npm run build
+#35 0.567 ▲ Next.js 16.5.0 (Turbopack)
+#35 ...
+
+#40 [migrate] exporting to image
+#40 exporting layers 0.1s done
+#40 exporting manifest sha256:e85c691743e4abfddb0b30d14f80b0ad9614c2811d0193b52852ce65bcc336ce 0.0s done
+#40 exporting config sha256:e9f5b971d3126a6930f314627f5ef3ce62b17da571ca20e846eb46fdaeaed863 0.0s done
+#40 exporting attestation manifest sha256:2187ffd8e08412a8a2c70728827dacf17ecbae5d6b52c90f3004e713f65acc53 0.0s done
+#40 exporting manifest list sha256:bf29b833d669e92712c9ee70d426545cefe57e6ccd91290fb322b61d43012125 0.0s done
+#40 naming to docker.io/library/peoplecore-api:local done
+#40 unpacking to docker.io/library/peoplecore-api:local 0.1s done
+#40 DONE 0.4s
+
+#35 [web 6/7] RUN npm run build
+#35 0.598 ✓ Running next.config.ts took 30ms
+#35 0.616 
+#35 0.634   Creating an optimized production build ...
+#35 ...
+
+#41 [api] resolving provenance for metadata file
+#41 DONE 0.1s
+
+#42 [migrate] resolving provenance for metadata file
+#42 DONE 0.0s
+
+#35 [web 6/7] RUN npm run build
+#35 3.188 ✓ Compiled successfully in 2.6s
+#35 3.192   Running TypeScript ...
+#35 5.784   Finished TypeScript in 2.6s ...
+#35 5.786   Collecting page data using 4 workers ...
+#35 6.007   Generating static pages using 4 workers (0/3) ...
+#35 6.140 ✓ Generating static pages using 4 workers (3/3) in 133ms
+#35 6.143   Finalizing page optimization ...
+#35 6.152 
+#35 6.154 Route (app)
+#35 6.154 ┌ ○ /
+#35 6.154 └ ○ /_not-found
+#35 6.154 
+#35 6.154 
+#35 6.154 ○  (Static)  prerendered as static content
+#35 6.154 
+#35 DONE 6.2s
+
+#43 [web 7/7] RUN chown -R node:node /app/.next
+#43 DONE 0.6s
+
+#44 [web] exporting to image
+#44 exporting layers
+#44 exporting layers 1.2s done
+#44 exporting manifest sha256:f0e0f3fab6b1cdd1e1e8809c6d53771e3b28f5ddf5c5a0f0471bb12f04828f8f 0.0s done
+#44 exporting config sha256:914c708378294f0428582d1c341f2ee504fe26acd4c8915cae8cfc8a8266b196 0.0s done
+#44 exporting attestation manifest sha256:c1b331839caec97d7f4cacb9460b9109699267ad2c8bfffc61f4585c6ae6d20d 0.0s done
+#44 exporting manifest list sha256:15565346b66271ea01d59815b4b84788ba7b05b7cd8d35ffd9b3aab9c208b29e 0.0s done
+#44 naming to docker.io/library/peoplecore-web:local done
+#44 unpacking to docker.io/library/peoplecore-web:local
+#44 unpacking to docker.io/library/peoplecore-web:local 0.4s done
+#44 DONE 1.7s
+
+#45 [web] resolving provenance for metadata file
+#45 DONE 0.0s
+ Image peoplecore-payroll:local Built 
+ Image peoplecore-analytics:local Built 
+ Image peoplecore-api:local Built 
+ Image peoplecore-api:local Built 
+ Image peoplecore-web:local Built 
+ Container peoplecore-analytics-1 Running 
+ Container peoplecore-proxy-1 Running 
+ Container peoplecore-payroll-1 Running 
+ Container peoplecore-redis-1 Running 
+ Container peoplecore-postgres-1 Running 
+ Container peoplecore-migrate-1 Recreate 
+ Container peoplecore-migrate-1 Recreated 
+ Container peoplecore-worker-1 Recreate 
+ Container peoplecore-api-1 Recreate 
+ Container peoplecore-worker-1 Recreated 
+ Container peoplecore-api-1 Recreated 
+ Container peoplecore-web-1 Recreate 
+ Container peoplecore-web-1 Recreated 
+ Container peoplecore-postgres-1 Waiting 
+ Container peoplecore-analytics-1 Waiting 
+ Container peoplecore-payroll-1 Waiting 
+ Container peoplecore-redis-1 Waiting 
+ Container peoplecore-redis-1 Healthy 
+ Container peoplecore-payroll-1 Healthy 
+ Container peoplecore-postgres-1 Healthy 
+ Container peoplecore-migrate-1 Starting 
+ Container peoplecore-analytics-1 Healthy 
+ Container peoplecore-migrate-1 Started 
+ Container peoplecore-migrate-1 Waiting 
+ Container peoplecore-migrate-1 Exited 
+ Container peoplecore-worker-1 Starting 
+ Container peoplecore-api-1 Starting 
+ Container peoplecore-worker-1 Started 
+ Container peoplecore-api-1 Started 
+ Container peoplecore-api-1 Waiting 
+ Container peoplecore-api-1 Healthy 
+ Container peoplecore-web-1 Starting 
+ Container peoplecore-web-1 Started 
+ Container peoplecore-web-1 Waiting 
+ Container peoplecore-web-1 Healthy 
+ Container peoplecore-payroll-1 Waiting 
+ Container peoplecore-api-1 Waiting 
+ Container peoplecore-web-1 Waiting 
+ Container peoplecore-worker-1 Waiting 
+ Container peoplecore-postgres-1 Waiting 
+ Container peoplecore-migrate-1 Waiting 
+ Container peoplecore-proxy-1 Waiting 
+ Container peoplecore-redis-1 Waiting 
+ Container peoplecore-analytics-1 Waiting 
+ Container peoplecore-migrate-1 Exited 
+ Container peoplecore-api-1 Healthy 
+ Container peoplecore-postgres-1 Healthy 
+ Container peoplecore-worker-1 Healthy 
+ Container peoplecore-payroll-1 Healthy 
+ Container peoplecore-web-1 Healthy 
+ Container peoplecore-redis-1 Healthy 
+ Container peoplecore-analytics-1 Healthy 
+ Container peoplecore-proxy-1 Healthy 
+ Image peoplecore-web:local Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 532B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from frontend.Dockerfile
+#2 transferring dockerfile: 466B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/node:24-bookworm-slim
+#3 DONE 0.9s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 139B done
+#4 DONE 0.0s
+
+#5 [1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:f3690d9da7fcdea20facb2f14f08cbd0f6e442164d8b4bae44f11e850597b48f
+#5 resolve docker.io/library/node:24-bookworm-slim@sha256:f3690d9da7fcdea20facb2f14f08cbd0f6e442164d8b4bae44f11e850597b48f 0.0s done
+#5 DONE 0.0s
+
+#6 [internal] load build context
+#6 transferring context: 582.50kB 0.0s done
+#6 DONE 0.1s
+
+#7 [2/7] WORKDIR /app
+#7 CACHED
+
+#8 [3/7] COPY --chown=node:node frontend/package*.json ./
+#8 CACHED
+
+#9 [4/7] RUN npm ci
+#9 CACHED
+
+#10 [5/7] COPY --chown=node:node frontend/ ./
+#10 DONE 0.0s
+
+#11 [6/7] RUN npm run build
+#11 0.228 
+#11 0.228 > build
+#11 0.228 > next build
+#11 0.228 
+#11 0.431 ▲ Next.js 16.5.0 (Turbopack)
+#11 0.457 ✓ Running next.config.ts took 25ms
+#11 0.469 
+#11 0.487   Creating an optimized production build ...
+#11 3.305 ✓ Compiled successfully in 2.8s
+#11 3.309   Running TypeScript ...
+#11 5.775   Finished TypeScript in 2.5s ...
+#11 5.777   Collecting page data using 4 workers ...
+#11 5.984   Generating static pages using 4 workers (0/3) ...
+#11 6.126 ✓ Generating static pages using 4 workers (3/3) in 142ms
+#11 6.130   Finalizing page optimization ...
+#11 6.140 
+#11 6.141 Route (app)
+#11 6.141 ┌ ○ /
+#11 6.141 └ ○ /_not-found
+#11 6.141 
+#11 6.141 
+#11 6.141 ○  (Static)  prerendered as static content
+#11 6.141 
+#11 DONE 6.2s
+
+#12 [7/7] RUN chown -R node:node /app/.next
+#12 DONE 0.6s
+
+#13 exporting to image
+#13 exporting layers
+#13 exporting layers 1.2s done
+#13 exporting manifest sha256:614bfbf4ff45c6c2f1f577c3d84e2c9db8931756b8c1553a6cbbfc170c576a59 0.0s done
+#13 exporting config sha256:5bc57a822e909db0a612ee161ac2a32fc88a0e10fca48e74e184a7a8569a0065 0.0s done
+#13 exporting attestation manifest sha256:866a32fd934f8448dfb260f07b9b67a4ce076e5ab90a4d1ae09c72444748457d 0.0s done
+#13 exporting manifest list sha256:f83d40f0b7665579b7dd8b7a8ac59a1f8f9df42ae087b96248d21bfe723ef0cf 0.0s done
+#13 naming to docker.io/library/peoplecore-web:local done
+#13 unpacking to docker.io/library/peoplecore-web:local
+#13 unpacking to docker.io/library/peoplecore-web:local 0.4s done
+#13 DONE 1.7s
+
+#14 resolving provenance for metadata file
+#14 DONE 0.0s
+ Image peoplecore-web:local Built 
+ Container peoplecore-web-1 Recreate 
+ Container peoplecore-web-1 Recreated 
+ Container peoplecore-web-1 Starting 
+ Container peoplecore-web-1 Started 
+ Container peoplecore-web-1 Waiting 
+ Container peoplecore-web-1 Healthy 
+ Image peoplecore-web:local Building 
+ Image peoplecore-api:local Building 
+ Image peoplecore-analytics:local Building 
+ Image peoplecore-api:local Building 
+ Image peoplecore-payroll:local Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 2.36kB done
+#1 DONE 0.0s
+
+#2 [api internal] load build definition from backend.Dockerfile
+#2 transferring dockerfile: 405B done
+#2 DONE 0.0s
+
+#3 [payroll internal] load build definition from payroll.Dockerfile
+#3 transferring dockerfile: 419B done
+#3 DONE 0.0s
+
+#4 [analytics internal] load build definition from analytics.Dockerfile
+#4 transferring dockerfile: 427B done
+#4 DONE 0.0s
+
+#5 [web internal] load build definition from frontend.Dockerfile
+#5 transferring dockerfile: 466B done
+#5 DONE 0.0s
+
+#6 [auth] library/node:pull token for registry-1.docker.io
+#6 DONE 0.0s
+
+#7 [auth] library/python:pull token for registry-1.docker.io
+#7 DONE 0.0s
+
+#8 [web internal] load metadata for docker.io/library/node:24-bookworm-slim
+#8 DONE 1.3s
+
+#9 [payroll internal] load metadata for docker.io/library/python:3.11-slim
+#9 DONE 1.3s
+
+#10 [api internal] load .dockerignore
+#10 transferring context: 139B done
+#10 DONE 0.0s
+
+#11 [analytics internal] load build context
+#11 transferring context: 3.76kB done
+#11 DONE 0.0s
+
+#12 [payroll internal] load build context
+#12 transferring context: 6.84kB done
+#12 DONE 0.0s
+
+#13 [payroll 1/5] FROM docker.io/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34
+#13 resolve docker.io/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34 0.0s done
+#13 DONE 0.0s
+
+#14 [analytics 3/5] COPY services/payroll/runtime-requirements.txt /app/requirements.txt
+#14 CACHED
+
+#15 [analytics 4/5] RUN pip install --no-cache-dir -r requirements.txt
+#15 CACHED
+
+#16 [analytics 5/5] COPY services/analytics /app/services/analytics
+#16 CACHED
+
+#17 [payroll 2/5] WORKDIR /app
+#17 CACHED
+
+#18 [payroll 4/5] RUN pip install --no-cache-dir -r requirements.txt
+#18 CACHED
+
+#19 [payroll 3/5] COPY services/payroll/runtime-requirements.txt /app/requirements.txt
+#19 CACHED
+
+#20 [payroll 5/5] COPY services/payroll /app/services/payroll
+#20 CACHED
+
+#21 [web internal] load build context
+#21 DONE 0.0s
+
+#22 [api internal] load build context
+#22 transferring context: 7.19kB 0.0s done
+#22 DONE 0.0s
+
+#23 [migrate 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:f3690d9da7fcdea20facb2f14f08cbd0f6e442164d8b4bae44f11e850597b48f
+#23 resolve docker.io/library/node:24-bookworm-slim@sha256:f3690d9da7fcdea20facb2f14f08cbd0f6e442164d8b4bae44f11e850597b48f 0.1s done
+#23 resolve docker.io/library/node:24-bookworm-slim@sha256:f3690d9da7fcdea20facb2f14f08cbd0f6e442164d8b4bae44f11e850597b48f 0.1s done
+#23 DONE 0.1s
+
+#24 [api 2/7] WORKDIR /app/backend
+#24 CACHED
+
+#25 [api 3/7] COPY --chown=node:node backend/package*.json ./
+#25 CACHED
+
+#26 [api 4/7] RUN npm ci
+#26 CACHED
+
+#21 [web internal] load build context
+#21 transferring context: 248.41kB 0.0s done
+#21 DONE 0.0s
+
+#27 [web 2/7] WORKDIR /app
+#27 CACHED
+
+#28 [web 3/7] COPY --chown=node:node frontend/package*.json ./
+#28 CACHED
+
+#29 [web 4/7] RUN npm ci
+#29 CACHED
+
+#30 [api 5/7] COPY --chown=node:node backend/src ./src
+#30 DONE 0.1s
+
+#31 [analytics] exporting to image
+#31 exporting layers done
+#31 exporting manifest sha256:4bebdb24418ed6545351cfbcabcb15370c31efbc441db7dc5cdf7fa7ae233379 done
+#31 exporting config sha256:e38f5b4fc7fe01d30da837e6f7cec9408683f66e9f87cd1acfe1343ed56ed0f9 done
+#31 exporting attestation manifest sha256:418eefb3b30437ed1e975405cf5017c48d9e6bb3f3b6cf4656d612dba1772381 0.0s done
+#31 exporting manifest list sha256:a65bade892de35e7b02698615f76b87c68c7e00eb138b7e8d897244d3a33e3b7 0.0s done
+#31 naming to docker.io/library/peoplecore-analytics:local done
+#31 unpacking to docker.io/library/peoplecore-analytics:local done
+#31 DONE 0.1s
+
+#32 [payroll] exporting to image
+#32 exporting layers done
+#32 exporting manifest sha256:bf115ad510c3028268c5aafc59b58c60e5709fd707f7554e3cc5051ade6935f9 done
+#32 exporting config sha256:5523d400b6ef1a72f2992190ccfc30e524fb34a196a414568f4b85f86c95cc55 done
+#32 exporting attestation manifest sha256:82f9dde872459d013faeb3779d9ee4d684a737bc73991d320769fff50efe874e 0.0s done
+#32 exporting manifest list sha256:de3c6d4bf9cc659379be8e2514154f63d1f41bb83f7c2c49ae6f5c24fb691160 0.0s done
+#32 naming to docker.io/library/peoplecore-payroll:local done
+#32 unpacking to docker.io/library/peoplecore-payroll:local done
+#32 DONE 0.1s
+
+#33 [web 5/7] COPY --chown=node:node frontend/ ./
+#33 DONE 0.0s
+
+#34 [migrate 6/7] COPY --chown=node:node database/migrations /app/database/migrations
+#34 DONE 0.1s
+
+#35 [web 6/7] RUN npm run build
+#35 ...
+
+#34 [api 6/7] COPY --chown=node:node database/migrations /app/database/migrations
+#34 DONE 0.1s
+
+#36 [migrate 7/7] COPY --chown=node:node docs/api/openapi.json /app/docs/api/openapi.json
+#36 DONE 0.1s
+
+#37 [payroll] resolving provenance for metadata file
+#37 DONE 0.0s
+
+#38 [analytics] resolving provenance for metadata file
+#38 DONE 0.0s
+
+#39 [api] exporting to image
+#39 exporting layers 0.1s done
+#39 exporting manifest sha256:f468f1541ea855a5e6c8abcd076752e0818c1b06a7af9e96232eb906f1e1d745 0.0s done
+#39 exporting config sha256:7113d5191d613c411a4f934c5133c79b6a1849dea309e93f6d788993a91a1355 0.0s done
+#39 exporting attestation manifest sha256:23863c1ef12c1a3cdd6daed0d19e25f566d2a521096e009988c6638fd7dbe77c
+#39 exporting attestation manifest sha256:23863c1ef12c1a3cdd6daed0d19e25f566d2a521096e009988c6638fd7dbe77c 0.0s done
+#39 exporting manifest list sha256:950087e2403cd963643482ba7a539137693743dc3e208dc39b8f1d949d0a3b05 0.0s done
+#39 naming to docker.io/library/peoplecore-api:local done
+#39 unpacking to docker.io/library/peoplecore-api:local
+#39 unpacking to docker.io/library/peoplecore-api:local 0.1s done
+#39 DONE 0.4s
+
+#40 [migrate] exporting to image
+#40 exporting layers 0.1s done
+#40 exporting manifest sha256:009eea09fc7b98742c5c89c92e48411c17d1102a4c2e816f0255d7d8917a6f25 0.0s done
+#40 exporting config sha256:978b0ae66f88457964eeba2bf45585a8ac95341bbb754de9c668153d07e845d1 0.0s done
+#40 exporting attestation manifest sha256:ed01adff3d97b4729ca82836e723a0dff3f9fdba6a56071775a190c18251b145 0.0s done
+#40 exporting manifest list sha256:4d8212303f98a4dc8a05582013cac6c333b3664b15f24a43a5e043cd597d1f01 0.0s done
+#40 naming to docker.io/library/peoplecore-api:local done
+#40 unpacking to docker.io/library/peoplecore-api:local 0.1s done
+#40 DONE 0.4s
+
+#35 [web 6/7] RUN npm run build
+#35 0.317 
+#35 0.317 > build
+#35 0.317 > next build
+#35 0.317 
+#35 0.602 ▲ Next.js 16.5.0 (Turbopack)
+#35 0.632 ✓ Running next.config.ts took 29ms
+#35 0.647 
+#35 ...
+
+#41 [migrate] resolving provenance for metadata file
+#41 DONE 0.1s
+
+#42 [api] resolving provenance for metadata file
+#42 DONE 0.0s
+
+#35 [web 6/7] RUN npm run build
+#35 0.668   Creating an optimized production build ...
+#35 3.531 ✓ Compiled successfully in 2.9s
+#35 3.534   Running TypeScript ...
+#35 6.279   Finished TypeScript in 2.7s ...
+#35 6.280   Collecting page data using 4 workers ...
+#35 6.499   Generating static pages using 4 workers (0/3) ...
+#35 6.637 ✓ Generating static pages using 4 workers (3/3) in 138ms
+#35 6.641   Finalizing page optimization ...
+#35 6.649 
+#35 6.650 Route (app)
+#35 6.650 ┌ ○ /
+#35 6.650 └ ○ /_not-found
+#35 6.650 
+#35 6.650 
+#35 6.651 ○  (Static)  prerendered as static content
+#35 6.651 
+#35 DONE 6.7s
+
+#43 [web 7/7] RUN chown -R node:node /app/.next
+#43 DONE 0.5s
+
+#44 [web] exporting to image
+#44 exporting layers
+#44 exporting layers 1.2s done
+#44 exporting manifest sha256:d6d80e72b5ce52a53902a39b7bb70ef7f288e3067b36c29547f4c315916729af 0.0s done
+#44 exporting config sha256:e55e8eff8ae21f3fe6a73506f34a107e5fb30aafc0f8cdc97a4c4b2d34d70a0a 0.0s done
+#44 exporting attestation manifest sha256:9e65c0fd88bef553a0158e655bba3c076ae4b738f4ebb8ba21212caa12774817 0.0s done
+#44 exporting manifest list sha256:05e0102eb3aa8bb4dab62dec576c39e490712df36dfd6d06c4907fbbd63711a8 0.0s done
+#44 naming to docker.io/library/peoplecore-web:local done
+#44 unpacking to docker.io/library/peoplecore-web:local
+#44 unpacking to docker.io/library/peoplecore-web:local 0.4s done
+#44 DONE 1.7s
+
+#45 [web] resolving provenance for metadata file
+#45 DONE 0.0s
+ Image peoplecore-web:local Built 
+ Image peoplecore-analytics:local Built 
+ Image peoplecore-api:local Built 
+ Image peoplecore-payroll:local Built 
+ Image peoplecore-api:local Built 
+ Container peoplecore-payroll-1 Running 
+ Container peoplecore-proxy-1 Running 
+ Container peoplecore-redis-1 Running 
+ Container peoplecore-analytics-1 Running 
+ Container peoplecore-postgres-1 Running 
+ Container peoplecore-migrate-1 Recreate 
+ Container peoplecore-migrate-1 Recreated 
+ Container peoplecore-api-1 Recreate 
+ Container peoplecore-worker-1 Recreate 
+ Container peoplecore-worker-1 Recreated 
+ Container peoplecore-api-1 Recreated 
+ Container peoplecore-web-1 Recreate 
+ Container peoplecore-web-1 Recreated 
+ Container peoplecore-analytics-1 Waiting 
+ Container peoplecore-redis-1 Waiting 
+ Container peoplecore-payroll-1 Waiting 
+ Container peoplecore-postgres-1 Waiting 
+ Container peoplecore-payroll-1 Healthy 
+ Container peoplecore-redis-1 Healthy 
+ Container peoplecore-postgres-1 Healthy 
+ Container peoplecore-migrate-1 Starting 
+ Container peoplecore-analytics-1 Healthy 
+ Container peoplecore-migrate-1 Started 
+ Container peoplecore-migrate-1 Waiting 
+ Container peoplecore-migrate-1 Exited 
+ Container peoplecore-worker-1 Starting 
+ Container peoplecore-api-1 Starting 
+ Container peoplecore-worker-1 Started 
+ Container peoplecore-api-1 Started 
+ Container peoplecore-api-1 Waiting 
+ Container peoplecore-api-1 Healthy 
+ Container peoplecore-web-1 Starting 
+ Container peoplecore-web-1 Started 
+ Container peoplecore-web-1 Waiting 
+ Container peoplecore-web-1 Healthy 
+ Container peoplecore-analytics-1 Waiting 
+ Container peoplecore-migrate-1 Waiting 
+ Container peoplecore-web-1 Waiting 
+ Container peoplecore-payroll-1 Waiting 
+ Container peoplecore-api-1 Waiting 
+ Container peoplecore-postgres-1 Waiting 
+ Container peoplecore-proxy-1 Waiting 
+ Container peoplecore-worker-1 Waiting 
+ Container peoplecore-redis-1 Waiting 
+ Container peoplecore-migrate-1 Exited 
+ Container peoplecore-postgres-1 Healthy 
+ Container peoplecore-web-1 Healthy 
+ Container peoplecore-payroll-1 Healthy 
+ Container peoplecore-proxy-1 Healthy 
+ Container peoplecore-api-1 Healthy 
+ Container peoplecore-analytics-1 Healthy 
+ Container peoplecore-redis-1 Healthy 
+ Container peoplecore-worker-1 Healthy 

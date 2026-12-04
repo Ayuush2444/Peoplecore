@@ -1,0 +1,79 @@
+
+> e2e
+> playwright test
+
+
+Running 10 tests using 1 worker
+
+  ok  1 tests\evidence.spec.ts:9:1 › HR opens a persisted profile, reporting structure and synthetic performance record (765ms)
+  ok  2 tests\evidence.spec.ts:31:1 › Swagger UI loads the local Express specification (611ms)
+  ok  3 tests\evidence.spec.ts:41:1 › records real lifecycle cases, document upload and administrator audit (1.4s)
+  ok  4 tests\workspace.spec.ts:20:1 › HR overview, directory search and shift templates (701ms)
+  ok  5 tests\workspace.spec.ts:35:1 › employee records attendance and sees own mobile workspace (553ms)
+  x   6 tests\workspace.spec.ts:53:1 › all secondary roles load their own scoped overview (6.1s)
+  x   7 tests\transactions.spec.ts:37:1 › prepare, approve and execute a synthetic payroll; employee downloads PDF (5.4s)
+  -   8 tests\transactions.spec.ts:80:1 › submits employee leave and verifies manager and HR approval screens
+  -   9 tests\transactions.spec.ts:106:1 › HR can see workforce metrics and monthly chart
+  -  10 tests\transactions.spec.ts:114:1 › employee requests a time correction and manager approves it
+
+
+  1) tests\transactions.spec.ts:37:1 › prepare, approve and execute a synthetic payroll; employee downloads PDF 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('heading', { name: 'Overview', exact: true })
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('heading', { name: 'Overview', exact: true }) with timeout 5000ms
+      - waiting for getByRole('heading', { name: 'Overview', exact: true })
+
+
+      13 |   await page.getByLabel('Password').fill(secret);
+      14 |   await open(page,'Sign in');
+    > 15 |   await expect(page.getByRole('heading',{name:'Overview',exact:true})).toBeVisible();
+         |                                                                        ^
+      16 | }
+      17 |
+      18 | async function photo(page:Page,assessment:string,name:string) {
+        at login (D:\Ayush\Assessment 7\frontend\tests\transactions.spec.ts:15:72)
+        at D:\Ayush\Assessment 7\frontend\tests\transactions.spec.ts:40:3
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\evidence\test-reports\playwright-output\transactions-prepare-appro-88d5e-roll-employee-downloads-PDF\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\evidence\test-reports\playwright-output\transactions-prepare-appro-88d5e-roll-employee-downloads-PDF\error-context.md
+
+  2) tests\workspace.spec.ts:53:1 › all secondary roles load their own scoped overview ─────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('heading', { name: 'Sign in' })
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('heading', { name: 'Sign in' }) with timeout 5000ms
+      - waiting for getByRole('heading', { name: 'Sign in' })
+
+
+      61 |     await page.screenshot({path:resolve(evidence,`05-${role}-overview.png`),fullPage:true});
+      62 |     await page.getByRole('button',{name:'Sign out'}).click();
+    > 63 |     await expect(page.getByRole('heading',{name:'Sign in'})).toBeVisible();
+         |                                                              ^
+      64 |   }
+      65 | });
+      66 |
+        at D:\Ayush\Assessment 7\frontend\tests\workspace.spec.ts:63:62
+
+    Error Context: ..\evidence\test-reports\playwright-output\workspace-all-secondary-roles-load-their-own-scoped-overview\error-context.md
+
+  2 failed
+    tests\transactions.spec.ts:37:1 › prepare, approve and execute a synthetic payroll; employee downloads PDF 
+    tests\workspace.spec.ts:53:1 › all secondary roles load their own scoped overview ──────────────
+  3 did not run
+  5 passed (16.5s)

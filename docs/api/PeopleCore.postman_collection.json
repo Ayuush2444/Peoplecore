@@ -1,0 +1,1372 @@
+{
+  "info": {
+    "name": "PeopleCore Local API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://127.0.0.1:4317"
+    },
+    {
+      "key": "accessToken",
+      "value": ""
+    },
+    {
+      "key": "refreshToken",
+      "value": ""
+    },
+    {
+      "key": "demoPassword",
+      "value": ""
+    },
+    {
+      "key": "resetCode",
+      "value": ""
+    },
+    {
+      "key": "newPassword",
+      "value": ""
+    },
+    {
+      "key": "base64File",
+      "value": ""
+    },
+    {
+      "key": "id",
+      "value": ""
+    },
+    {
+      "key": "runId",
+      "value": ""
+    },
+    {
+      "key": "employeeId",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "Service health",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "noauth"
+        },
+        "url": "{{baseUrl}}/health"
+      }
+    },
+    {
+      "name": "Database readiness",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "noauth"
+        },
+        "url": "{{baseUrl}}/ready"
+      }
+    },
+    {
+      "name": "Create session",
+      "request": {
+        "method": "POST",
+        "auth": {
+          "type": "noauth"
+        },
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"employee@peoplecore.test\",\n  \"password\": \"{{demoPassword}}\"\n}"
+        },
+        "url": "{{baseUrl}}/api/v1/auth/login"
+      }
+    },
+    {
+      "name": "Rotate refresh token",
+      "request": {
+        "method": "POST",
+        "auth": {
+          "type": "noauth"
+        },
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"refreshToken\": \"{{refreshToken}}\"\n}"
+        },
+        "url": "{{baseUrl}}/api/v1/auth/refresh"
+      }
+    },
+    {
+      "name": "Current account",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "url": "{{baseUrl}}/api/v1/auth/me"
+      }
+    },
+    {
+      "name": "Revoke current session",
+      "request": {
+        "method": "POST",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "url": "{{baseUrl}}/api/v1/auth/logout"
+      }
+    },
+    {
+      "name": "Issue development password reset",
+      "request": {
+        "method": "POST",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"employee@peoplecore.test\"\n}"
+        },
+        "url": "{{baseUrl}}/api/v1/auth/reset/issue"
+      }
+    },
+    {
+      "name": "Redeem development password reset",
+      "request": {
+        "method": "POST",
+        "auth": {
+          "type": "noauth"
+        },
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"code\": \"{{resetCode}}\",\n  \"password\": \"{{newPassword}}\"\n}"
+        },
+        "url": "{{baseUrl}}/api/v1/auth/reset/complete"
+      }
+    },
+    {
+      "name": "Administrator account listing",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "url": "{{baseUrl}}/api/v1/accounts"
+      }
+    },
+    {
+      "name": "Provision a synthetic account",
+      "request": {
+        "method": "POST",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"employeeId\": 1,\n  \"role\": \"employee\"\n}"
+        },
+        "url": "{{baseUrl}}/api/v1/accounts"
+      }
+    },
+    {
+      "name": "Change an account role",
+      "request": {
+        "method": "POST",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"role\": \"manager\"\n}"
+        },
+        "url": "{{baseUrl}}/api/v1/accounts/{{id}}/role"
+      }
+    },
+    {
+      "name": "Scoped employee directory",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "url": "{{baseUrl}}/api/v1/employees"
+      }
+    },
+    {
+      "name": "Employee profile",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "url": "{{baseUrl}}/api/v1/employees/{{id}}"
+      }
+    },
+    {
+      "name": "Create employee",
+      "request": {
+        "method": "POST",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"code\": \"DEMO-NEW\",\n  \"name\": \"Casey Demo\",\n  \"email\": \"casey@peoplecore.test\",\n  \"departmentId\": 1,\n  \"designationId\": 1,\n  \"managerId\": null,\n  \"joinedOn\": \"2026-01-05\"\n}"
+        },
+        "url": "{{baseUrl}}/api/v1/employees"
+      }
+    },
+    {
+      "name": "Change employee organization fields",
+      "request": {
+        "method": "PATCH",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Casey Demo\",\n  \"departmentId\": 1,\n  \"designationId\": 1,\n  \"managerId\": null,\n  \"teamId\": null\n}"
+        },
+        "url": "{{baseUrl}}/api/v1/employees/{{id}}"
+      }
+    },
+    {
+      "name": "Employment history",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "url": "{{baseUrl}}/api/v1/employees/{{id}}/history"
+      }
+    },
+    {
+      "name": "Departments",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "url": "{{baseUrl}}/api/v1/departments"
+      }
+    },
+    {
+      "name": "Designations",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "url": "{{baseUrl}}/api/v1/designations"
+      }
+    },
+    {
+      "name": "Reporting relationships",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "url": "{{baseUrl}}/api/v1/organization"
+      }
+    },
+    {
+      "name": "Create department",
+      "request": {
+        "method": "POST",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Synthetic department\"\n}"
+        },
+        "url": "{{baseUrl}}/api/v1/organization/departments"
+      }
+    },
+    {
+      "name": "Create designation",
+      "request": {
+        "method": "POST",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Synthetic designation\"\n}"
+        },
+        "url": "{{baseUrl}}/api/v1/organization/designations"
+      }
+    },
+    {
+      "name": "Create team",
+      "request": {
+        "method": "POST",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Synthetic team\",\n  \"departmentId\": 1\n}"
+        },
+        "url": "{{baseUrl}}/api/v1/organization/teams"
+      }
+    },
+    {
+      "name": "Assign department head",
+      "request": {
+        "method": "POST",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"employeeId\": 1\n}"
+        },
+        "url": "{{baseUrl}}/api/v1/organization/departments/{{id}}/head"
+      }
+    },
+    {
+      "name": "Administrator runtime metrics",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "url": "{{baseUrl}}/api/v1/metrics"
+      }
+    },
+    {
+      "name": "Administrator audit trail",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "url": "{{baseUrl}}/api/v1/audit"
+      }
+    },
+    {
+      "name": "Lifecycle cases",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "url": "{{baseUrl}}/api/v1/lifecycle"
+      }
+    },
+    {
+      "name": "Start a lifecycle case",
+      "request": {
+        "method": "POST",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"kind\": \"offboarding\",\n  \"effectiveDay\": \"2026-01-30\"\n}"
+        },
+        "url": "{{baseUrl}}/api/v1/lifecycle"
+      }
+    },
+    {
+      "name": "Advance case or complete task",
+      "request": {
+        "method": "POST",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"action\": \"advance\"\n}"
+        },
+        "url": "{{baseUrl}}/api/v1/lifecycle/{{id}}/action"
+      }
+    },
+    {
+      "name": "Scoped leave requests",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "url": "{{baseUrl}}/api/v1/workforce/leave"
+      }
+    },
+    {
+      "name": "Leave types and own balances",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "url": "{{baseUrl}}/api/v1/workforce/leave/options"
+      }
+    },
+    {
+      "name": "Request leave",
+      "request": {
+        "method": "POST",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"typeId\": 1,\n  \"start\": \"2026-01-12\",\n  \"end\": \"2026-01-12\",\n  \"reason\": \"Synthetic demonstration\"\n}"
+        },
+        "url": "{{baseUrl}}/api/v1/workforce/leave"
+      }
+    },
+    {
+      "name": "Approve, reject or cancel leave",
+      "request": {
+        "method": "POST",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"decision\": \"approve\"\n}"
+        },
+        "url": "{{baseUrl}}/api/v1/workforce/leave/{{id}}/decision"
+      }
+    },
+    {
+      "name": "Shift templates",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "url": "{{baseUrl}}/api/v1/workforce/shifts"
+      }
+    },
+    {
+      "name": "Create shift",
+      "request": {
+        "method": "POST",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Example night\",\n  \"timezone\": \"Asia/Kolkata\",\n  \"begins\": \"22:00\",\n  \"ends\": \"06:00\"\n}"
+        },
+        "url": "{{baseUrl}}/api/v1/workforce/shifts"
+      }
+    },
+    {
+      "name": "Scoped shift schedule",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "url": "{{baseUrl}}/api/v1/workforce/shift-assignments"
+      }
+    },
+    {
+      "name": "Assign shift",
+      "request": {
+        "method": "POST",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"employeeId\": 1,\n  \"shiftId\": 2,\n  \"date\": \"2026-01-12\"\n}"
+        },
+        "url": "{{baseUrl}}/api/v1/workforce/shift-assignments"
+      }
+    },
+    {
+      "name": "Scoped history of shift changes",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "url": "{{baseUrl}}/api/v1/workforce/shift-assignments/history"
+      }
+    },
+    {
+      "name": "Change a future shift",
+      "request": {
+        "method": "POST",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"shiftId\": 2\n}"
+        },
+        "url": "{{baseUrl}}/api/v1/workforce/shift-assignments/{{id}}/change"
+      }
+    },
+    {
+      "name": "Attendance and missing punches summary",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "url": "{{baseUrl}}/api/v1/attendance-summary"
+      }
+    },
+    {
+      "name": "Scoped attendance",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "url": "{{baseUrl}}/api/v1/workforce/attendance"
+      }
+    },
+    {
+      "name": "Record clock-in",
+      "request": {
+        "method": "POST",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "url": "{{baseUrl}}/api/v1/workforce/attendance/clock-in"
+      }
+    },
+    {
+      "name": "Record clock-out",
+      "request": {
+        "method": "POST",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "url": "{{baseUrl}}/api/v1/workforce/attendance/clock-out"
+      }
+    },
+    {
+      "name": "Scoped corrections",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "url": "{{baseUrl}}/api/v1/attendance-corrections"
+      }
+    },
+    {
+      "name": "Request correction",
+      "request": {
+        "method": "POST",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"attendanceId\": 1,\n  \"clockIn\": \"2026-01-12T09:00:00+05:30\",\n  \"clockOut\": \"2026-01-12T18:00:00+05:30\",\n  \"reason\": \"Missing punch\"\n}"
+        },
+        "url": "{{baseUrl}}/api/v1/attendance-corrections"
+      }
+    },
+    {
+      "name": "Approve or reject correction",
+      "request": {
+        "method": "POST",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"decision\": \"approved\"\n}"
+        },
+        "url": "{{baseUrl}}/api/v1/attendance-corrections/{{id}}/decision"
+      }
+    },
+    {
+      "name": "Payroll corrections",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "url": "{{baseUrl}}/api/v1/payroll/adjustments"
+      }
+    },
+    {
+      "name": "Enter an adjustment for a later period",
+      "request": {
+        "method": "POST",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"runId\": 1,\n  \"employeeId\": 1,\n  \"effectiveOn\": \"2026-12-15\",\n  \"kind\": \"earning\",\n  \"amount\": \"25.00\",\n  \"reason\": \"Synthetic adjustment\"\n}"
+        },
+        "url": "{{baseUrl}}/api/v1/payroll/adjustments"
+      }
+    },
+    {
+      "name": "Approve a payroll correction",
+      "request": {
+        "method": "POST",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "url": "{{baseUrl}}/api/v1/payroll/adjustments/{{id}}/approve"
+      }
+    },
+    {
+      "name": "Payroll ledger",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "url": "{{baseUrl}}/api/v1/payroll/runs"
+      }
+    },
+    {
+      "name": "Prepare pay period",
+      "request": {
+        "method": "POST",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"start\": \"2025-04-01\",\n  \"end\": \"2025-04-30\"\n}"
+        },
+        "url": "{{baseUrl}}/api/v1/payroll/runs"
+      }
+    },
+    {
+      "name": "Approve as a separate actor",
+      "request": {
+        "method": "POST",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "url": "{{baseUrl}}/api/v1/payroll/runs/{{id}}/approve"
+      }
+    },
+    {
+      "name": "Execute or replay",
+      "request": {
+        "method": "POST",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "url": "{{baseUrl}}/api/v1/payroll/runs/{{id}}/execute"
+      }
+    },
+    {
+      "name": "Create effective-dated revision",
+      "request": {
+        "method": "POST",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"employeeId\": 1,\n  \"effectiveOn\": \"2026-01-01\",\n  \"components\": {\n    \"basic\": \"4200.00\",\n    \"tax_rate\": \"0.10\"\n  }\n}"
+        },
+        "url": "{{baseUrl}}/api/v1/payroll/salary-revisions"
+      }
+    },
+    {
+      "name": "Authorized payslips",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "url": "{{baseUrl}}/api/v1/payroll/payslips"
+      }
+    },
+    {
+      "name": "Download payslip PDF",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "url": "{{baseUrl}}/api/v1/payroll/payslips/{{runId}}/{{employeeId}}/pdf"
+      }
+    },
+    {
+      "name": "Authorized document metadata",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "url": "{{baseUrl}}/api/v1/records/documents"
+      }
+    },
+    {
+      "name": "Upload authorized document",
+      "request": {
+        "method": "POST",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"example.pdf\",\n  \"category\": \"employment\",\n  \"data\": \"{{base64File}}\"\n}"
+        },
+        "url": "{{baseUrl}}/api/v1/records/documents"
+      }
+    },
+    {
+      "name": "Download authorized document",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "url": "{{baseUrl}}/api/v1/records/documents/{{id}}/file"
+      }
+    },
+    {
+      "name": "Review cycles",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "url": "{{baseUrl}}/api/v1/records/review-cycles"
+      }
+    },
+    {
+      "name": "Create review cycle",
+      "request": {
+        "method": "POST",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Synthetic cycle\",\n  \"starts\": \"2026-01-01\",\n  \"ends\": \"2026-12-31\"\n}"
+        },
+        "url": "{{baseUrl}}/api/v1/records/review-cycles"
+      }
+    },
+    {
+      "name": "Scoped performance reviews",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "url": "{{baseUrl}}/api/v1/records/reviews"
+      }
+    },
+    {
+      "name": "Assign a performance goal",
+      "request": {
+        "method": "POST",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"cycleId\": 1,\n  \"employeeId\": 1,\n  \"goal\": \"Complete demo training\"\n}"
+        },
+        "url": "{{baseUrl}}/api/v1/records/reviews"
+      }
+    },
+    {
+      "name": "Submit assessment, feedback or approval",
+      "request": {
+        "method": "POST",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"action\": \"assess\",\n  \"content\": \"Synthetic demonstration\"\n}"
+        },
+        "url": "{{baseUrl}}/api/v1/records/reviews/{{id}}/action"
+      }
+    },
+    {
+      "name": "Date-filtered workforce metrics",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "url": "{{baseUrl}}/api/v1/analytics/workforce?start=2026-01-01&end=2026-12-31"
+      }
+    },
+    {
+      "name": "Mock notifications and delivery status",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "url": "{{baseUrl}}/api/v1/integrations/outbox"
+      }
+    },
+    {
+      "name": "Retry failed preview",
+      "request": {
+        "method": "POST",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "url": "{{baseUrl}}/api/v1/integrations/outbox/{{id}}/retry"
+      }
+    },
+    {
+      "name": "Download reconciled mock CSV",
+      "request": {
+        "method": "GET",
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{accessToken}}"
+            }
+          ]
+        },
+        "url": "{{baseUrl}}/api/v1/integrations/payroll/{{id}}/export"
+      }
+    }
+  ]
+}

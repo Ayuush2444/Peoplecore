@@ -1,0 +1,18 @@
+{
+  "path": "/api/v1/employees?sort=unsupported",
+  "status": 400,
+  "body": {
+    "error": {
+      "message": "Invalid request",
+      "fields": [
+        {
+          "path": [
+            "sort"
+          ],
+          "message": "Invalid option: expected one of \"name\"|\"joined\""
+        }
+      ]
+    },
+    "requestId": "2b4dbe0c-9707-4e9a-81e8-ab8588e3d84b"
+  }
+}

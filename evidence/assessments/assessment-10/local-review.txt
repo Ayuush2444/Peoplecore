@@ -1,0 +1,15 @@
+Initialized empty Git repository in D:/Ayush/Assessment 7/.data/governance-47bb44f55be94339a75df0a627d1edb3/.git/
+[main (root-commit) f701d76] Record local governance baseline
+ 1 file changed, 1 insertion(+)
+ create mode 100644 review.md
+[payroll/review-evidence 78aa7e0] Record payroll review inputs and quality evidence
+ 1 file changed, 4 insertions(+)
+Merge made by the 'ort' strategy.
+ review.md | 4 ++++
+ 1 file changed, 4 insertions(+)
+*   e1dcf5b (HEAD -> main, tag: local-simulated-review) Simulate gated payroll review merge
+|\  
+| * 78aa7e0 (payroll/review-evidence) Record payroll review inputs and quality evidence
+|/  
+* f701d76 Record local governance baseline
+No remote configured in simulation repository.

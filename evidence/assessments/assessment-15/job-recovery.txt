@@ -1,0 +1,24 @@
+{
+  "phase": "after attempts exhausted",
+  "observation": {
+    "id": "16",
+    "event": "unsupported_synthetic_fixture",
+    "failed_at": "2026-12-04T09:24:44.093Z",
+    "failure": "Mock notification job exhausted retries",
+    "processed_at": null,
+    "recovery_count": 0,
+    "previews": 0
+  }
+}
+{
+  "phase": "after correcting fixture and retrying once",
+  "observation": {
+    "id": "16",
+    "event": "leave_approved",
+    "failed_at": null,
+    "failure": null,
+    "processed_at": "2026-12-04T09:24:45.905Z",
+    "recovery_count": 1,
+    "previews": 2
+  }
+}

@@ -1,0 +1,338 @@
+{
+  "path": "/api/v1/organization",
+  "status": 200,
+  "body": {
+    "data": [
+      {
+        "id": 102,
+        "name": "Drew Brook",
+        "manager_id": null,
+        "department_id": 3,
+        "team_id": null,
+        "department": "Finance",
+        "head_id": null,
+        "team": null,
+        "designation": "Specialist"
+      },
+      {
+        "id": 103,
+        "name": "Emery Brook",
+        "manager_id": null,
+        "department_id": 3,
+        "team_id": null,
+        "department": "Finance",
+        "head_id": null,
+        "team": null,
+        "designation": "Specialist"
+      },
+      {
+        "id": 149,
+        "name": "Fictional Onboarding",
+        "manager_id": null,
+        "department_id": 3,
+        "team_id": null,
+        "department": "Finance",
+        "head_id": null,
+        "team": null,
+        "designation": "Coordinator"
+      },
+      {
+        "id": 106,
+        "name": "Kit Grove",
+        "manager_id": null,
+        "department_id": 3,
+        "team_id": null,
+        "department": "Finance",
+        "head_id": null,
+        "team": null,
+        "designation": "Specialist"
+      },
+      {
+        "id": 104,
+        "name": "Lane Brook",
+        "manager_id": null,
+        "department_id": 3,
+        "team_id": null,
+        "department": "Finance",
+        "head_id": null,
+        "team": null,
+        "designation": "Specialist"
+      },
+      {
+        "id": 100,
+        "name": "Noel North",
+        "manager_id": null,
+        "department_id": 3,
+        "team_id": null,
+        "department": "Finance",
+        "head_id": null,
+        "team": null,
+        "designation": "Specialist"
+      },
+      {
+        "id": 107,
+        "name": "Quinn Grove",
+        "manager_id": null,
+        "department_id": 3,
+        "team_id": null,
+        "department": "Finance",
+        "head_id": null,
+        "team": null,
+        "designation": "Specialist"
+      },
+      {
+        "id": 105,
+        "name": "Sage Grove",
+        "manager_id": null,
+        "department_id": 3,
+        "team_id": null,
+        "department": "Finance",
+        "head_id": null,
+        "team": null,
+        "designation": "Specialist"
+      },
+      {
+        "id": 101,
+        "name": "Sky North",
+        "manager_id": null,
+        "department_id": 3,
+        "team_id": null,
+        "department": "Finance",
+        "head_id": null,
+        "team": null,
+        "designation": "Specialist"
+      },
+      {
+        "id": 4,
+        "name": "Taylor Francis",
+        "manager_id": null,
+        "department_id": 3,
+        "team_id": null,
+        "department": "Finance",
+        "head_id": null,
+        "team": null,
+        "designation": "Specialist"
+      },
+      {
+        "id": 1,
+        "name": "Avery Chen",
+        "manager_id": null,
+        "department_id": 1,
+        "team_id": null,
+        "department": "Operations",
+        "head_id": null,
+        "team": null,
+        "designation": "Lead"
+      },
+      {
+        "id": 84,
+        "name": "Drew North",
+        "manager_id": null,
+        "department_id": 1,
+        "team_id": null,
+        "department": "Operations",
+        "head_id": null,
+        "team": null,
+        "designation": "Coordinator"
+      },
+      {
+        "id": 85,
+        "name": "Emery North",
+        "manager_id": null,
+        "department_id": 1,
+        "team_id": null,
+        "department": "Operations",
+        "head_id": null,
+        "team": null,
+        "designation": "Coordinator"
+      },
+      {
+        "id": 88,
+        "name": "Kit Brook",
+        "manager_id": null,
+        "department_id": 1,
+        "team_id": null,
+        "department": "Operations",
+        "head_id": null,
+        "team": null,
+        "designation": "Coordinator"
+      },
+      {
+        "id": 86,
+        "name": "Lane North",
+        "manager_id": null,
+        "department_id": 1,
+        "team_id": null,
+        "department": "Operations",
+        "head_id": null,
+        "team": null,
+        "designation": "Coordinator"
+      },
+      {
+        "id": 90,
+        "name": "Noel Grove",
+        "manager_id": null,
+        "department_id": 1,
+        "team_id": null,
+        "department": "Operations",
+        "head_id": null,
+        "team": null,
+        "designation": "Coordinator"
+      },
+      {
+        "id": 89,
+        "name": "Quinn Brook",
+        "manager_id": null,
+        "department_id": 1,
+        "team_id": null,
+        "department": "Operations",
+        "head_id": null,
+        "team": null,
+        "designation": "Coordinator"
+      },
+      {
+        "id": 2,
+        "name": "Riley Morgan",
+        "manager_id": 1,
+        "department_id": 1,
+        "team_id": null,
+        "department": "Operations",
+        "head_id": null,
+        "team": null,
+        "designation": "Coordinator"
+      },
+      {
+        "id": 87,
+        "name": "Sage Brook",
+        "manager_id": null,
+        "department_id": 1,
+        "team_id": null,
+        "department": "Operations",
+        "head_id": null,
+        "team": null,
+        "designation": "Coordinator"
+      },
+      {
+        "id": 5,
+        "name": "Samira Lane",
+        "manager_id": null,
+        "department_id": 1,
+        "team_id": null,
+        "department": "Operations",
+        "head_id": null,
+        "team": null,
+        "designation": "Specialist"
+      },
+      {
+        "id": 91,
+        "name": "Sky Grove",
+        "manager_id": null,
+        "department_id": 1,
+        "team_id": null,
+        "department": "Operations",
+        "head_id": null,
+        "team": null,
+        "designation": "Coordinator"
+      },
+      {
+        "id": 97,
+        "name": "Drew Grove",
+        "manager_id": null,
+        "department_id": 2,
+        "team_id": null,
+        "department": "People",
+        "head_id": null,
+        "team": null,
+        "designation": "Lead"
+      },
+      {
+        "id": 98,
+        "name": "Emery Grove",
+        "manager_id": null,
+        "department_id": 2,
+        "team_id": null,
+        "department": "People",
+        "head_id": null,
+        "team": null,
+        "designation": "Lead"
+      },
+      {
+        "id": 3,
+        "name": "Jordan Ellis",
+        "manager_id": null,
+        "department_id": 2,
+        "team_id": null,
+        "department": "People",
+        "head_id": null,
+        "team": null,
+        "designation": "Specialist"
+      },
+      {
+        "id": 93,
+        "name": "Kit North",
+        "manager_id": null,
+        "department_id": 2,
+        "team_id": null,
+        "department": "People",
+        "head_id": null,
+        "team": null,
+        "designation": "Lead"
+      },
+      {
+        "id": 99,
+        "name": "Lane Grove",
+        "manager_id": null,
+        "department_id": 2,
+        "team_id": null,
+        "department": "People",
+        "head_id": null,
+        "team": null,
+        "designation": "Lead"
+      },
+      {
+        "id": 95,
+        "name": "Noel Brook",
+        "manager_id": null,
+        "department_id": 2,
+        "team_id": null,
+        "department": "People",
+        "head_id": null,
+        "team": null,
+        "designation": "Lead"
+      },
+      {
+        "id": 94,
+        "name": "Quinn North",
+        "manager_id": null,
+        "department_id": 2,
+        "team_id": null,
+        "department": "People",
+        "head_id": null,
+        "team": null,
+        "designation": "Lead"
+      },
+      {
+        "id": 92,
+        "name": "Sage North",
+        "manager_id": null,
+        "department_id": 2,
+        "team_id": null,
+        "department": "People",
+        "head_id": null,
+        "team": null,
+        "designation": "Lead"
+      },
+      {
+        "id": 96,
+        "name": "Sky Brook",
+        "manager_id": null,
+        "department_id": 2,
+        "team_id": null,
+        "department": "People",
+        "head_id": null,
+        "team": null,
+        "designation": "Lead"
+      }
+    ]
+  }
+}

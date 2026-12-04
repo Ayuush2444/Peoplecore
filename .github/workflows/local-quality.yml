@@ -1,0 +1,56 @@
+name: PeopleCore assessment quality and release review
+on:
+  workflow_dispatch:
+    inputs:
+      record_release_review:
+        description: Record local release review after quality checks
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: [self-hosted, Windows]
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Validate Docker runtime
+        run: docker info
+      - name: Install, migrate, and seed
+        shell: pwsh
+        run: ./setup.ps1
+      - name: Dependency audit
+        shell: pwsh
+        run: |
+          npm --prefix backend audit --audit-level=high
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          npm --prefix frontend audit --audit-level=high
+          exit $LASTEXITCODE
+      - name: Check types, builds, tests, and coverage
+        shell: pwsh
+        run: ./test-all.ps1
+      - name: Build local images
+        shell: pwsh
+        run: docker compose -f compose.yaml -f compose.full.yaml build
+      - name: Package reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: peoplecore-test-reports
+          path: evidence/test-reports
+  review:
+    if: ${{ inputs.record_release_review }}
+    needs: verify
+    runs-on: [self-hosted, Windows]
+    environment: assessment-local-release-review
+    steps:
+      - name: Record approval
+        shell: pwsh
+        run: Write-Output 'Quality gates passed and the approval environment released the local assessment review.'
+

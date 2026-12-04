@@ -1,0 +1,684 @@
+{
+  "path": "/api/v1/integrations/outbox",
+  "status": 200,
+  "body": {
+    "data": [
+      {
+        "id": "37",
+        "event": "leave_approved",
+        "entity_id": "27",
+        "created_at": "2026-12-04T09:35:46.836Z",
+        "processed_at": "2026-12-04T09:35:47.161Z",
+        "failed_at": null,
+        "failure": null,
+        "recovery_count": 0,
+        "previews": [
+          {
+            "channel": "mock-email",
+            "subject": "Leave approved"
+          },
+          {
+            "channel": "mock-calendar",
+            "subject": "Leave approved"
+          }
+        ]
+      },
+      {
+        "id": "36",
+        "event": "payroll_executed",
+        "entity_id": "27",
+        "created_at": "2026-12-04T09:35:18.611Z",
+        "processed_at": "2026-12-04T09:35:20.074Z",
+        "failed_at": null,
+        "failure": null,
+        "recovery_count": 0,
+        "previews": [
+          {
+            "channel": "mock-email",
+            "subject": "Payroll completed"
+          }
+        ]
+      },
+      {
+        "id": "35",
+        "event": "shift_assigned",
+        "entity_id": "91",
+        "created_at": "2026-12-04T09:35:17.542Z",
+        "processed_at": "2026-12-04T09:35:18.267Z",
+        "failed_at": null,
+        "failure": null,
+        "recovery_count": 0,
+        "previews": [
+          {
+            "channel": "mock-calendar",
+            "subject": "Shift assigned"
+          }
+        ]
+      },
+      {
+        "id": "34",
+        "event": "onboarding_requested",
+        "entity_id": "9",
+        "created_at": "2026-12-04T09:35:17.517Z",
+        "processed_at": "2026-12-04T09:35:18.145Z",
+        "failed_at": null,
+        "failure": null,
+        "recovery_count": 0,
+        "previews": [
+          {
+            "channel": "mock-email",
+            "subject": "Onboarding started"
+          },
+          {
+            "channel": "mock-calendar",
+            "subject": "Onboarding started"
+          }
+        ]
+      },
+      {
+        "id": "33",
+        "event": "leave_approved",
+        "entity_id": "25",
+        "created_at": "2026-12-04T09:35:17.442Z",
+        "processed_at": "2026-12-04T09:35:18.238Z",
+        "failed_at": null,
+        "failure": null,
+        "recovery_count": 0,
+        "previews": [
+          {
+            "channel": "mock-email",
+            "subject": "Leave approved"
+          },
+          {
+            "channel": "mock-calendar",
+            "subject": "Leave approved"
+          }
+        ]
+      },
+      {
+        "id": "32",
+        "event": "leave_approved",
+        "entity_id": "24",
+        "created_at": "2026-12-04T09:33:21.722Z",
+        "processed_at": "2026-12-04T09:33:22.815Z",
+        "failed_at": null,
+        "failure": null,
+        "recovery_count": 0,
+        "previews": [
+          {
+            "channel": "mock-email",
+            "subject": "Leave approved"
+          },
+          {
+            "channel": "mock-calendar",
+            "subject": "Leave approved"
+          }
+        ]
+      },
+      {
+        "id": "31",
+        "event": "onboarding_requested",
+        "entity_id": "7",
+        "created_at": "2026-12-04T09:33:14.687Z",
+        "processed_at": "2026-12-04T09:33:15.538Z",
+        "failed_at": null,
+        "failure": null,
+        "recovery_count": 0,
+        "previews": [
+          {
+            "channel": "mock-email",
+            "subject": "Onboarding started"
+          },
+          {
+            "channel": "mock-calendar",
+            "subject": "Onboarding started"
+          }
+        ]
+      },
+      {
+        "id": "30",
+        "event": "payroll_executed",
+        "entity_id": "24",
+        "created_at": "2026-12-04T09:32:51.827Z",
+        "processed_at": "2026-12-04T09:32:52.029Z",
+        "failed_at": null,
+        "failure": null,
+        "recovery_count": 0,
+        "previews": [
+          {
+            "channel": "mock-email",
+            "subject": "Payroll completed"
+          }
+        ]
+      },
+      {
+        "id": "29",
+        "event": "shift_assigned",
+        "entity_id": "89",
+        "created_at": "2026-12-04T09:32:50.675Z",
+        "processed_at": "2026-12-04T09:32:52.025Z",
+        "failed_at": null,
+        "failure": null,
+        "recovery_count": 0,
+        "previews": [
+          {
+            "channel": "mock-calendar",
+            "subject": "Shift assigned"
+          }
+        ]
+      },
+      {
+        "id": "28",
+        "event": "onboarding_requested",
+        "entity_id": "6",
+        "created_at": "2026-12-04T09:32:50.593Z",
+        "processed_at": "2026-12-04T09:32:52.009Z",
+        "failed_at": null,
+        "failure": null,
+        "recovery_count": 0,
+        "previews": [
+          {
+            "channel": "mock-email",
+            "subject": "Onboarding started"
+          },
+          {
+            "channel": "mock-calendar",
+            "subject": "Onboarding started"
+          }
+        ]
+      },
+      {
+        "id": "27",
+        "event": "leave_approved",
+        "entity_id": "22",
+        "created_at": "2026-12-04T09:32:50.527Z",
+        "processed_at": "2026-12-04T09:32:51.893Z",
+        "failed_at": null,
+        "failure": null,
+        "recovery_count": 0,
+        "previews": [
+          {
+            "channel": "mock-email",
+            "subject": "Leave approved"
+          },
+          {
+            "channel": "mock-calendar",
+            "subject": "Leave approved"
+          }
+        ]
+      },
+      {
+        "id": "26",
+        "event": "leave_approved",
+        "entity_id": "21",
+        "created_at": "2026-12-04T09:29:27.07Z",
+        "processed_at": "2026-12-04T09:29:28.395Z",
+        "failed_at": null,
+        "failure": null,
+        "recovery_count": 0,
+        "previews": [
+          {
+            "channel": "mock-email",
+            "subject": "Leave approved"
+          },
+          {
+            "channel": "mock-calendar",
+            "subject": "Leave approved"
+          }
+        ]
+      },
+      {
+        "id": "25",
+        "event": "payroll_executed",
+        "entity_id": "21",
+        "created_at": "2026-12-04T09:28:58.611Z",
+        "processed_at": "2026-12-04T09:28:59.469Z",
+        "failed_at": null,
+        "failure": null,
+        "recovery_count": 0,
+        "previews": [
+          {
+            "channel": "mock-email",
+            "subject": "Payroll completed"
+          }
+        ]
+      },
+      {
+        "id": "24",
+        "event": "shift_assigned",
+        "entity_id": "87",
+        "created_at": "2026-12-04T09:28:57.463Z",
+        "processed_at": "2026-12-04T09:28:57.662Z",
+        "failed_at": null,
+        "failure": null,
+        "recovery_count": 0,
+        "previews": [
+          {
+            "channel": "mock-calendar",
+            "subject": "Shift assigned"
+          }
+        ]
+      },
+      {
+        "id": "23",
+        "event": "onboarding_requested",
+        "entity_id": "5",
+        "created_at": "2026-12-04T09:28:57.401Z",
+        "processed_at": "2026-12-04T09:28:57.549Z",
+        "failed_at": null,
+        "failure": null,
+        "recovery_count": 0,
+        "previews": [
+          {
+            "channel": "mock-email",
+            "subject": "Onboarding started"
+          },
+          {
+            "channel": "mock-calendar",
+            "subject": "Onboarding started"
+          }
+        ]
+      },
+      {
+        "id": "22",
+        "event": "leave_approved",
+        "entity_id": "19",
+        "created_at": "2026-12-04T09:28:57.356Z",
+        "processed_at": "2026-12-04T09:28:57.633Z",
+        "failed_at": null,
+        "failure": null,
+        "recovery_count": 0,
+        "previews": [
+          {
+            "channel": "mock-email",
+            "subject": "Leave approved"
+          },
+          {
+            "channel": "mock-calendar",
+            "subject": "Leave approved"
+          }
+        ]
+      },
+      {
+        "id": "21",
+        "event": "leave_approved",
+        "entity_id": "18",
+        "created_at": "2026-12-04T09:25:54.166Z",
+        "processed_at": "2026-12-04T09:25:54.686Z",
+        "failed_at": null,
+        "failure": null,
+        "recovery_count": 0,
+        "previews": [
+          {
+            "channel": "mock-email",
+            "subject": "Leave approved"
+          },
+          {
+            "channel": "mock-calendar",
+            "subject": "Leave approved"
+          }
+        ]
+      },
+      {
+        "id": "20",
+        "event": "payroll_executed",
+        "entity_id": "18",
+        "created_at": "2026-12-04T09:25:27.041Z",
+        "processed_at": "2026-12-04T09:25:27.576Z",
+        "failed_at": null,
+        "failure": null,
+        "recovery_count": 0,
+        "previews": [
+          {
+            "channel": "mock-email",
+            "subject": "Payroll completed"
+          }
+        ]
+      },
+      {
+        "id": "19",
+        "event": "shift_assigned",
+        "entity_id": "85",
+        "created_at": "2026-12-04T09:25:26.149Z",
+        "processed_at": "2026-12-04T09:25:27.5Z",
+        "failed_at": null,
+        "failure": null,
+        "recovery_count": 0,
+        "previews": [
+          {
+            "channel": "mock-calendar",
+            "subject": "Shift assigned"
+          }
+        ]
+      },
+      {
+        "id": "18",
+        "event": "onboarding_requested",
+        "entity_id": "4",
+        "created_at": "2026-12-04T09:25:26.075Z",
+        "processed_at": "2026-12-04T09:25:27.496Z",
+        "failed_at": null,
+        "failure": null,
+        "recovery_count": 0,
+        "previews": [
+          {
+            "channel": "mock-email",
+            "subject": "Onboarding started"
+          },
+          {
+            "channel": "mock-calendar",
+            "subject": "Onboarding started"
+          }
+        ]
+      },
+      {
+        "id": "17",
+        "event": "leave_approved",
+        "entity_id": "16",
+        "created_at": "2026-12-04T09:25:26.036Z",
+        "processed_at": "2026-12-04T09:25:27.429Z",
+        "failed_at": null,
+        "failure": null,
+        "recovery_count": 0,
+        "previews": [
+          {
+            "channel": "mock-email",
+            "subject": "Leave approved"
+          },
+          {
+            "channel": "mock-calendar",
+            "subject": "Leave approved"
+          }
+        ]
+      },
+      {
+        "id": "16",
+        "event": "leave_approved",
+        "entity_id": "2a068fc6-dfcd-4c83-ac79-786ea4c53978",
+        "created_at": "2026-12-04T09:24:33.059Z",
+        "processed_at": "2026-12-04T09:24:45.905Z",
+        "failed_at": null,
+        "failure": null,
+        "recovery_count": 1,
+        "previews": [
+          {
+            "channel": "mock-email",
+            "subject": "Leave approved"
+          },
+          {
+            "channel": "mock-calendar",
+            "subject": "Leave approved"
+          }
+        ]
+      },
+      {
+        "id": "15",
+        "event": "leave_approved",
+        "entity_id": "15",
+        "created_at": "2026-12-04T09:23:14.6Z",
+        "processed_at": "2026-12-04T09:23:15.831Z",
+        "failed_at": null,
+        "failure": null,
+        "recovery_count": 0,
+        "previews": [
+          {
+            "channel": "mock-email",
+            "subject": "Leave approved"
+          },
+          {
+            "channel": "mock-calendar",
+            "subject": "Leave approved"
+          }
+        ]
+      },
+      {
+        "id": "14",
+        "event": "payroll_executed",
+        "entity_id": "15",
+        "created_at": "2026-12-04T09:22:47.454Z",
+        "processed_at": "2026-12-04T09:22:48.747Z",
+        "failed_at": null,
+        "failure": null,
+        "recovery_count": 0,
+        "previews": [
+          {
+            "channel": "mock-email",
+            "subject": "Payroll completed"
+          }
+        ]
+      },
+      {
+        "id": "13",
+        "event": "shift_assigned",
+        "entity_id": "83",
+        "created_at": "2026-12-04T09:22:46.419Z",
+        "processed_at": "2026-12-04T09:22:46.879Z",
+        "failed_at": null,
+        "failure": null,
+        "recovery_count": 0,
+        "previews": [
+          {
+            "channel": "mock-calendar",
+            "subject": "Shift assigned"
+          }
+        ]
+      },
+      {
+        "id": "12",
+        "event": "onboarding_requested",
+        "entity_id": "3",
+        "created_at": "2026-12-04T09:22:46.381Z",
+        "processed_at": "2026-12-04T09:22:46.875Z",
+        "failed_at": null,
+        "failure": null,
+        "recovery_count": 0,
+        "previews": [
+          {
+            "channel": "mock-email",
+            "subject": "Onboarding started"
+          },
+          {
+            "channel": "mock-calendar",
+            "subject": "Onboarding started"
+          }
+        ]
+      },
+      {
+        "id": "11",
+        "event": "leave_approved",
+        "entity_id": "13",
+        "created_at": "2026-12-04T09:22:46.311Z",
+        "processed_at": "2026-12-04T09:22:46.798Z",
+        "failed_at": null,
+        "failure": null,
+        "recovery_count": 0,
+        "previews": [
+          {
+            "channel": "mock-email",
+            "subject": "Leave approved"
+          },
+          {
+            "channel": "mock-calendar",
+            "subject": "Leave approved"
+          }
+        ]
+      },
+      {
+        "id": "10",
+        "event": "leave_approved",
+        "entity_id": "12",
+        "created_at": "2026-12-04T09:19:57.216Z",
+        "processed_at": "2026-12-04T09:19:59.061Z",
+        "failed_at": null,
+        "failure": null,
+        "recovery_count": 0,
+        "previews": [
+          {
+            "channel": "mock-email",
+            "subject": "Leave approved"
+          },
+          {
+            "channel": "mock-calendar",
+            "subject": "Leave approved"
+          }
+        ]
+      },
+      {
+        "id": "9",
+        "event": "payroll_executed",
+        "entity_id": "12",
+        "created_at": "2026-12-04T09:19:22.101Z",
+        "processed_at": "2026-12-04T09:19:22.887Z",
+        "failed_at": null,
+        "failure": null,
+        "recovery_count": 0,
+        "previews": [
+          {
+            "channel": "mock-email",
+            "subject": "Payroll completed"
+          }
+        ]
+      },
+      {
+        "id": "8",
+        "event": "shift_assigned",
+        "entity_id": "81",
+        "created_at": "2026-12-04T09:19:22.102Z",
+        "processed_at": "2026-12-04T09:19:22.956Z",
+        "failed_at": null,
+        "failure": null,
+        "recovery_count": 0,
+        "previews": [
+          {
+            "channel": "mock-calendar",
+            "subject": "Shift assigned"
+          }
+        ]
+      },
+      {
+        "id": "7",
+        "event": "onboarding_requested",
+        "entity_id": "2",
+        "created_at": "2026-12-04T09:19:21.098Z",
+        "processed_at": "2026-12-04T09:19:22.956Z",
+        "failed_at": null,
+        "failure": null,
+        "recovery_count": 0,
+        "previews": [
+          {
+            "channel": "mock-email",
+            "subject": "Onboarding started"
+          },
+          {
+            "channel": "mock-calendar",
+            "subject": "Onboarding started"
+          }
+        ]
+      },
+      {
+        "id": "6",
+        "event": "payroll_executed",
+        "entity_id": "9",
+        "created_at": "2026-12-04T09:17:49.629Z",
+        "processed_at": "2026-12-04T09:19:03.057Z",
+        "failed_at": null,
+        "failure": null,
+        "recovery_count": 0,
+        "previews": [
+          {
+            "channel": "mock-email",
+            "subject": "Payroll completed"
+          }
+        ]
+      },
+      {
+        "id": "5",
+        "event": "shift_assigned",
+        "entity_id": "79",
+        "created_at": "2026-12-04T09:17:49.373Z",
+        "processed_at": "2026-12-04T09:19:03.053Z",
+        "failed_at": null,
+        "failure": null,
+        "recovery_count": 0,
+        "previews": [
+          {
+            "channel": "mock-calendar",
+            "subject": "Shift assigned"
+          }
+        ]
+      },
+      {
+        "id": "4",
+        "event": "onboarding_requested",
+        "entity_id": "1",
+        "created_at": "2026-12-04T09:17:48.438Z",
+        "processed_at": "2026-12-04T09:19:03.047Z",
+        "failed_at": null,
+        "failure": null,
+        "recovery_count": 0,
+        "previews": [
+          {
+            "channel": "mock-email",
+            "subject": "Onboarding started"
+          },
+          {
+            "channel": "mock-calendar",
+            "subject": "Onboarding started"
+          }
+        ]
+      },
+      {
+        "id": "3",
+        "event": "payroll_executed",
+        "entity_id": "6",
+        "created_at": "2026-12-04T09:12:41.636Z",
+        "processed_at": "2026-12-04T09:19:02.969Z",
+        "failed_at": null,
+        "failure": null,
+        "recovery_count": 0,
+        "previews": [
+          {
+            "channel": "mock-email",
+            "subject": "Payroll completed"
+          }
+        ]
+      },
+      {
+        "id": "2",
+        "event": "shift_assigned",
+        "entity_id": "77",
+        "created_at": "2026-12-04T09:12:40.691Z",
+        "processed_at": "2026-12-04T09:19:02.965Z",
+        "failed_at": null,
+        "failure": null,
+        "recovery_count": 0,
+        "previews": [
+          {
+            "channel": "mock-calendar",
+            "subject": "Shift assigned"
+          }
+        ]
+      },
+      {
+        "id": "1",
+        "event": "leave_approved",
+        "entity_id": "7",
+        "created_at": "2026-12-04T09:12:40.567Z",
+        "processed_at": "2026-12-04T09:19:02.875Z",
+        "failed_at": null,
+        "failure": null,
+        "recovery_count": 0,
+        "previews": [
+          {
+            "channel": "mock-email",
+            "subject": "Leave approved"
+          },
+          {
+            "channel": "mock-calendar",
+            "subject": "Leave approved"
+          }
+        ]
+      }
+    ]
+  }
+}

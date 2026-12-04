@@ -1,0 +1,248 @@
+{
+  "path": "/api/v1/attendance-summary?start=2026-11-20&end=2026-12-04",
+  "status": 200,
+  "body": {
+    "data": [
+      {
+        "id": 102,
+        "name": "Drew Brook",
+        "scheduled": 1,
+        "attended": 1,
+        "missing_clock_ins": 0,
+        "missing_clock_outs": 0,
+        "late": 0,
+        "holiday_assignments": 0
+      },
+      {
+        "id": 97,
+        "name": "Drew Grove",
+        "scheduled": 1,
+        "attended": 1,
+        "missing_clock_ins": 0,
+        "missing_clock_outs": 0,
+        "late": 0,
+        "holiday_assignments": 0
+      },
+      {
+        "id": 84,
+        "name": "Drew North",
+        "scheduled": 1,
+        "attended": 0,
+        "missing_clock_ins": 1,
+        "missing_clock_outs": 0,
+        "late": 0,
+        "holiday_assignments": 0
+      },
+      {
+        "id": 103,
+        "name": "Emery Brook",
+        "scheduled": 1,
+        "attended": 1,
+        "missing_clock_ins": 0,
+        "missing_clock_outs": 0,
+        "late": 0,
+        "holiday_assignments": 0
+      },
+      {
+        "id": 98,
+        "name": "Emery Grove",
+        "scheduled": 1,
+        "attended": 0,
+        "missing_clock_ins": 1,
+        "missing_clock_outs": 0,
+        "late": 0,
+        "holiday_assignments": 0
+      },
+      {
+        "id": 85,
+        "name": "Emery North",
+        "scheduled": 1,
+        "attended": 1,
+        "missing_clock_ins": 0,
+        "missing_clock_outs": 0,
+        "late": 0,
+        "holiday_assignments": 0
+      },
+      {
+        "id": 88,
+        "name": "Kit Brook",
+        "scheduled": 1,
+        "attended": 1,
+        "missing_clock_ins": 0,
+        "missing_clock_outs": 0,
+        "late": 1,
+        "holiday_assignments": 0
+      },
+      {
+        "id": 106,
+        "name": "Kit Grove",
+        "scheduled": 1,
+        "attended": 1,
+        "missing_clock_ins": 0,
+        "missing_clock_outs": 0,
+        "late": 0,
+        "holiday_assignments": 0
+      },
+      {
+        "id": 93,
+        "name": "Kit North",
+        "scheduled": 1,
+        "attended": 1,
+        "missing_clock_ins": 0,
+        "missing_clock_outs": 0,
+        "late": 0,
+        "holiday_assignments": 0
+      },
+      {
+        "id": 104,
+        "name": "Lane Brook",
+        "scheduled": 1,
+        "attended": 1,
+        "missing_clock_ins": 0,
+        "missing_clock_outs": 0,
+        "late": 1,
+        "holiday_assignments": 0
+      },
+      {
+        "id": 99,
+        "name": "Lane Grove",
+        "scheduled": 1,
+        "attended": 1,
+        "missing_clock_ins": 0,
+        "missing_clock_outs": 0,
+        "late": 0,
+        "holiday_assignments": 0
+      },
+      {
+        "id": 86,
+        "name": "Lane North",
+        "scheduled": 1,
+        "attended": 1,
+        "missing_clock_ins": 0,
+        "missing_clock_outs": 0,
+        "late": 0,
+        "holiday_assignments": 0
+      },
+      {
+        "id": 95,
+        "name": "Noel Brook",
+        "scheduled": 1,
+        "attended": 1,
+        "missing_clock_ins": 0,
+        "missing_clock_outs": 0,
+        "late": 0,
+        "holiday_assignments": 0
+      },
+      {
+        "id": 90,
+        "name": "Noel Grove",
+        "scheduled": 1,
+        "attended": 1,
+        "missing_clock_ins": 0,
+        "missing_clock_outs": 0,
+        "late": 0,
+        "holiday_assignments": 0
+      },
+      {
+        "id": 100,
+        "name": "Noel North",
+        "scheduled": 1,
+        "attended": 1,
+        "missing_clock_ins": 0,
+        "missing_clock_outs": 0,
+        "late": 1,
+        "holiday_assignments": 0
+      },
+      {
+        "id": 89,
+        "name": "Quinn Brook",
+        "scheduled": 1,
+        "attended": 1,
+        "missing_clock_ins": 0,
+        "missing_clock_outs": 0,
+        "late": 0,
+        "holiday_assignments": 0
+      },
+      {
+        "id": 107,
+        "name": "Quinn Grove",
+        "scheduled": 1,
+        "attended": 1,
+        "missing_clock_ins": 0,
+        "missing_clock_outs": 0,
+        "late": 0,
+        "holiday_assignments": 0
+      },
+      {
+        "id": 94,
+        "name": "Quinn North",
+        "scheduled": 1,
+        "attended": 1,
+        "missing_clock_ins": 0,
+        "missing_clock_outs": 0,
+        "late": 0,
+        "holiday_assignments": 0
+      },
+      {
+        "id": 87,
+        "name": "Sage Brook",
+        "scheduled": 1,
+        "attended": 1,
+        "missing_clock_ins": 0,
+        "missing_clock_outs": 0,
+        "late": 0,
+        "holiday_assignments": 0
+      },
+      {
+        "id": 105,
+        "name": "Sage Grove",
+        "scheduled": 1,
+        "attended": 0,
+        "missing_clock_ins": 1,
+        "missing_clock_outs": 0,
+        "late": 0,
+        "holiday_assignments": 0
+      },
+      {
+        "id": 92,
+        "name": "Sage North",
+        "scheduled": 1,
+        "attended": 1,
+        "missing_clock_ins": 0,
+        "missing_clock_outs": 0,
+        "late": 1,
+        "holiday_assignments": 0
+      },
+      {
+        "id": 96,
+        "name": "Sky Brook",
+        "scheduled": 1,
+        "attended": 1,
+        "missing_clock_ins": 0,
+        "missing_clock_outs": 0,
+        "late": 1,
+        "holiday_assignments": 0
+      },
+      {
+        "id": 91,
+        "name": "Sky Grove",
+        "scheduled": 1,
+        "attended": 0,
+        "missing_clock_ins": 1,
+        "missing_clock_outs": 0,
+        "late": 0,
+        "holiday_assignments": 0
+      },
+      {
+        "id": 101,
+        "name": "Sky North",
+        "scheduled": 1,
+        "attended": 1,
+        "missing_clock_ins": 0,
+        "missing_clock_outs": 0,
+        "late": 0,
+        "holiday_assignments": 0
+      }
+    ]
+  }
+}

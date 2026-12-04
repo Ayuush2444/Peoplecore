@@ -1,0 +1,58 @@
+{
+  "path": "/api/v1/employees?limit=3",
+  "status": 200,
+  "body": {
+    "data": [
+      {
+        "id": 1,
+        "code": "DEMO-MANAGER",
+        "name": "Avery Chen",
+        "email": "manager@peoplecore.test",
+        "department_id": 1,
+        "department": "Operations",
+        "designation_id": 2,
+        "designation": "Lead",
+        "team_id": null,
+        "manager_id": null,
+        "joined_on": "2025-01-15T00:00:00Z",
+        "exited_on": null,
+        "status": "active"
+      },
+      {
+        "id": 102,
+        "code": "SYN-009",
+        "name": "Drew Brook",
+        "email": "synthetic-9@peoplecore.test",
+        "department_id": 3,
+        "department": "Finance",
+        "designation_id": 3,
+        "designation": "Specialist",
+        "team_id": null,
+        "manager_id": null,
+        "joined_on": "2026-03-23T00:00:00Z",
+        "exited_on": null,
+        "status": "active"
+      },
+      {
+        "id": 97,
+        "code": "SYN-017",
+        "name": "Drew Grove",
+        "email": "synthetic-17@peoplecore.test",
+        "department_id": 2,
+        "department": "People",
+        "designation_id": 2,
+        "designation": "Lead",
+        "team_id": null,
+        "manager_id": null,
+        "joined_on": "2026-06-03T00:00:00Z",
+        "exited_on": null,
+        "status": "active"
+      }
+    ],
+    "meta": {
+      "total": 30,
+      "page": 1,
+      "limit": 3
+    }
+  }
+}
